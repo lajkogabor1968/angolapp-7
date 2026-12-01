@@ -21,7 +21,7 @@ function bookLessonFinder(){const root=el('tabs');const old=document.getElementB
 function activate(){stopAudio();round=null;content.replaceChildren();document.body.classList.toggle('sni',level==='sni');el('level').value=level;el('chapters').replaceChildren();lessons.forEach((l,i)=>{const b=button(l.title,()=>{unit=i;tab=0;save('lesson',current().id);activate()});b.setAttribute('aria-current',String(unit===i));el('chapters').append(b)});sectionNav();bookLessonFinder();el('lesson').textContent=tab===10?'Teszt és témazáró':tab===8?'Egyéni gyakorlás':current().title;el('theme').textContent=tab===8||tab===10?'':current().theme;if(tab===0)reading();else if(tab===1)vocabulary();else if(tab===2)grammar();else if(tab===8)customSetup();else if(tab===9)workbookHome();else if(tab===10)assessmentsHome();else introduction()}
 function readingRows(parent,group){const rows=current()[group],bar=node('div',undefined,'reader-tools'),list=node('div',undefined,'sentences');const help=button('Fordítás és kiejtés',()=>setHelp(help.getAttribute('aria-pressed')!=='true'));function setHelp(v){help.setAttribute('aria-pressed',String(v));list.classList.toggle('with-help',v)}setHelp(level!=='normal');bar.append(listenButton(group,0,rows.length-1,'▶ Felolvasás','Teljes olvasmány felolvasása'),help);parent.append(bar,list);rows.forEach(([en,hu,phon],i)=>{const r=node('div',undefined,'row audio-row'),w=node('div');w.append(english('p',en,'en'),node('p',hu,'translation'),node('p',phon,'phon'));r.append(w,listenButton(group,i,i,'▶','Felolvasás: '+en));list.append(r)})}
 function audioHeading(t){const h=node('div',undefined,'audio-heading');h.append(node('h3',t),speedSwitch());content.append(h)}
-function reading(){audioHeading('Olvasmány');if(level==='sni'){readingRows(content,'short');readingRows(detail('Hosszabb olvasmány',content),'reading')}else readingRows(content,'reading');content.append(node('p','A magyar betűs kiejtés közelítő segítség; a pontosabb hangzáshoz hallgasd meg a felolvasást.','note'));const [t,p,e]=current().talk;detail('Beszédgyakorlat · '+t,content).append(node('p',p),english('p',e,'en'))}
+function reading(){if(current().id==='3c')edisonRoute();audioHeading('Olvasmány');if(level==='sni'){readingRows(content,'short');readingRows(detail('Hosszabb olvasmány',content),'reading')}else readingRows(content,'reading');content.append(node('p','A magyar betűs kiejtés közelítő segítség; a pontosabb hangzáshoz hallgasd meg a felolvasást.','note'));const [t,p,e]=current().talk;detail('Beszédgyakorlat · '+t,content).append(node('p',p),english('p',e,'en'))}
 function shuffled(xs){const a=xs.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function choices([prompt,answer,...wrong],extra={}){return {prompt,answer,options:shuffled([answer,...shuffled([...new Set(wrong.filter(w=>w!==answer))]).slice(0,level==='sni'?1:2)]),...extra}}
 const vocabKey=(l,i)=>l.id+'|'+l.vocab[i][0]+'|'+l.vocab[i][1];const difficultWords=()=>load('vocabDifficult',{});
@@ -48,4 +48,62 @@ el('level').addEventListener('change',e=>{level=e.target.value;save('level',leve
 const directUnit=lessons.findIndex(l=>l.id===directParams.get('lecke'));
 if(directUnit>=0){unit=directUnit;const requestedTab=Number(directParams.get('feladat'));if(Number.isInteger(requestedTab)&&[0,1,2,3,4,5,6,7,9].includes(requestedTab))tab=requestedTab;}
 if(['normal','btmn','sni'].includes(directParams.get('mode')))level=directParams.get('mode');
+
+/* 3C · Tankönyv 32–33. oldal, önálló gyakorlás. */
+const edisonText=[
+['Thomas Edison was a famous American inventor. He was born in Milan, Ohio, in 1847.','Thomas Edison híres amerikai feltaláló volt. 1847-ben született az ohiói Milanban.'],
+['He went to school for only three months. His teachers did not think he was very clever, so his mother, a teacher, taught him at home.','Csak három hónapig járt iskolába. Tanárai nem tartották túl okosnak, ezért tanárnő édesanyja otthon tanította.'],
+['He was a curious child and loved reading and doing experiments.','Kíváncsi gyerek volt, szeretett olvasni és kísérletezni.'],
+['Edison did many different jobs, but he continued his experiments. He earned money from his inventions.','Edison sokféle munkát végzett, de folytatta a kísérletezést. Pénzt keresett találmányaival.'],
+['He often worked with other people, including scientists. He worked hard and spent years improving some of his inventions.','Gyakran dolgozott másokkal, köztük tudósokkal. Keményen dolgozott, és éveket töltött egyes találmányai tökéletesítésével.'],
+['He helped develop a practical electric light bulb. He became famous around the world. His work changed people’s lives.','Segített kifejleszteni egy gyakorlatban használható elektromos izzót. Világhírű lett. Munkája megváltoztatta az emberek életét.']];
+const edisonGroups=[
+['A · Was / were','I/he/she/it → was; you/we/they → were. Tagadás: wasn’t / weren’t. Kérdésben az ige kerül előre.',[
+['Where ___ you last night?','were','was','did'],['I ___ at the shopping centre.','was','were','am'],['___ there lots of people?','Were','Was','Did'],['No, there ___.','weren’t','wasn’t','didn’t'],['It ___ boring.','was','were','did'],['___ you and Natalie at home?','Were','Was','Did'],['No, we ___.','weren’t','wasn’t','didn’t'],['___ Alice there, too?','Was','Were','Did'],['Yes, she ___.','was','were','did'],['It ___ great fun.','was','were','did'],['We ___ at our cousins’ house.','were','was','did']]],
+['B · Past Simple','Szabályos: -ed; try → tried. Rendhagyó: leave → left, have → had, come → came, swim → swam. Did után alapalak.',[
+['Peter ___ (leave) home at eight.','left','leaved','leave'],['He ___ (try) to find a taxi.','tried','tryed','try'],['There ___ (be) a lot of traffic.','was','were','be'],['He ___ (use) his motorbike.','used','useed','uses'],['I ___ (have) a party last weekend.','had','haved','have'],['My friends ___ (come) to my house.','came','comed','come'],['My mother ___ (cook) food.','cooked','cook','cooks'],['My sister ___ (prepare) snacks.','prepared','prepareed','prepares'],['We ___ (have) lots of fun.','had','haved','have'],['What did you ___ (do) last weekend?','do','did','done'],['My family and I ___ (visit) a forest.','visited','visit','visitted'],['Did you ___ (take) any pictures?','take','took','taken'],['We ___ (swim) in the river.','swam','swimmed','swum']]],
+['C · Can / could','Can / can’t: jelen; could / couldn’t: múltbeli képesség. Utánuk alapige áll.',[
+['I ___ find my sunglasses now. They are lost.','can’t','couldn’t','could'],['___ you play football now?','Can','Did','Was'],['Yes, I ___ play football. I play every week.','can','couldn’t','can’t'],['I ___ play yesterday because the weather was bad.','couldn’t','can’t','can'],['My brother ___ speak French two years ago, but now he can.','couldn’t','can’t','can'],['We ___ go to the beach yesterday because our car broke down.','couldn’t','can’t','can']]],
+['D · Adverbs of manner','Melléknév: milyen? Módhatározó: hogyan? Többnyire -ly. Good → well; fast → fast; happy → happily.',[
+['He is a careful driver. He drives ___.','carefully','careful','carefuly'],['They are terrible players. They play ___.','terribly','terrible','terriblely'],['The baby is quiet. He is sleeping ___.','quietly','quiet','quietness'],['Mandy is a good painter. She paints ___.','well','good','goodly'],['Tim is a fast runner. He runs ___.','fast','fastly','faster'],['The children were happy. They played ___.','happily','happy','happyly'],['This is an easy exercise. You can do it ___.','easily','easy','easyly'],['Alice is polite. She speaks ___.','politely','polite','politeness']]],
+['C · Vocabulary','A szöveg kiemelt szavai és további fontos kifejezései.',[
+['What does inventor mean?','feltaláló','találmány','tudós'],['What does curious mean?','kíváncsi','híres','okos'],['What does invention mean?','találmány','feltaláló','kísérlet'],['How do you say villanykörte?','light bulb','light switch','lightning'],['How do you say kísérlet?','experiment','experience','exercise'],['How do you say tudós?','scientist','science','invent']]],
+['B · Reading comprehension','A 33. oldal olvasmánya alapján. A szöveg a feladatoknál is megjelenik.',[
+['Where and when was Edison born?','In Milan, Ohio, in 1847.','In London in 1847.','In Milan, Italy, in 1874.'],['Who taught him at home?','His mother.','His father.','His uncle.'],['What did he love doing as a child?','Reading and doing experiments.','Playing football.','Travelling around the world.'],['Who did he often work with?','Other people, including scientists.','Only his mother.','Nobody.'],['Which invention is mentioned in the text?','The electric light bulb.','The bicycle.','The television.'],['Why do we remember Edison today?','His work changed people’s lives.','He was a famous singer.','He went to school for many years.'],['How long did he go to school?','Three months.','Three years.','Ten years.']]],
+['Sentence challenge · Szorgalmi','Válaszd ki a helyes angol mondatot!',[
+['Edison 1847-ben született.','Edison was born in 1847.','Edison were born in 1847.','Edison did born in 1847.'],['Édesanyja otthon tanította.','His mother taught him at home.','His mother teached him at home.','His mother teach him at home.'],['Keményen dolgozott.','He worked hard.','He work hard.','He worked hardly.'],['Nem tudtam tegnap úszni.','I couldn’t swim yesterday.','I couldn’t swam yesterday.','I can’t swim yesterday.'],['A gyerekek boldogan játszottak.','The children played happily.','The children played happy.','The children play happily yesterday.']]]
+].map(([title,help,rows],i)=>({id:'tk3c-'+i,title:(i<4?'32. o. · ':'33. o. · ')+title,help,items:rows.map(([prompt,answer,...wrong])=>({prompt,answer,wrong,alternatives:[],edisonGroup:i}))}));
+function edisonRoute(){
+ const p=node('section',undefined,'panel');p.id='edison-32-33';content.append(p);
+ p.append(node('h3','3C · Grammar Practice & Thomas Edison'),node('p','Tankönyv 32–33. oldal · Órai tanulási útvonal, kb. 45 perc. A teljes feladatbank külön gyakorlásra is használható.'));
+ const rules=detail('Rövid nyelvtani vázlat (5 perc)',p);rules.open=true;
+ edisonGroups.slice(0,4).forEach(g=>rules.append(node('h4',g.title),node('p',g.help)));
+ const read=detail('Thomas Edison – bővített olvasmány (8–10 perc)',p);read.open=true;
+ const bulb=node('p','💡 Thomas Edison');bulb.style.fontSize='1.25rem';read.append(bulb);
+ const speak=button('▶ Angol felolvasás',()=>{if(!('speechSynthesis' in window)){el('soundStatus').textContent='Ezen az eszközön nincs böngészős felolvasás; az eredeti rövid olvasmány hangja lent elérhető.';return;}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(edisonText.map(x=>x[0]).join(' '));u.lang='en-GB';u.rate=level==='sni'?.75:.9;u.onerror=()=>{el('soundStatus').textContent='A felolvasás nem érhető el ezen az eszközön.'};window.speechSynthesis.speak(u)});
+ read.append(speak,button('■ Leállítás',()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel()}));
+ edisonText.forEach(([en,hu])=>{read.append(english('p',en,'en'));const d=detail('Magyar jelentés',read);d.open=level==='sni';d.append(node('p',hu))});
+ const vocab=detail('Mini szótár (4–5 perc)',p);
+ [['inventor','feltaláló'],['invention','találmány'],['curious','kíváncsi'],['experiment','kísérlet'],['scientist','tudós'],['light bulb','villanykörte'],['earn money','pénzt keres'],['improve','tökéletesít'],['work hard','keményen dolgozik'],['be born','megszületik']].forEach(([a,b])=>vocab.append(node('p',a+' – '+b)));
+ const counts=level==='sni'?[3,3,2,3,2,3]:level==='btmn'?[4,4,3,4,3,4]:[5,5,4,5,3,6];
+ const selected=edisonGroups.slice(0,6).flatMap((g,i)=>g.items.slice(0,counts[i]));
+ const route={id:'tk3c-route',title:'32–33. o. · Órai útvonal',help:'Az elolvasott szöveg és a nyelvtani vázlat után.',items:selected};
+ function start(g){if('speechSynthesis' in window)window.speechSynthesis.cancel();tab=9;activate();workbookGroup=g;startRound(workbookItems(g))}
+ p.append(node('h4','Órai gyakorlás (kb. 25 perc)'),node('p',selected.length+' feladat · '+(level==='sni'?'két válaszlehetőség, magyar olvasási segítség':level==='btmn'?'választás és segítséggel történő beírás':'önálló válaszadás és választás')+' · minden válasz után azonnali ellenőrzés és hibajavítás.'),button('Órai gyakorlás indítása · '+selected.length+' feladat',()=>start(route),'primary'));
+ const more=detail('Külön feladatcsoportok és szorgalmi',p);
+ edisonGroups.forEach(g=>more.append(node('p',g.title+' · '+g.items.length+' feladat'),button('Indítás: '+g.title,()=>start(g))));
+}
+const baseWorkbookItems=workbookItems;
+workbookItems=function(g){
+ if(!g.id.startsWith('tk3c-'))return baseWorkbookItems(g);
+ return g.items.map(i=>{
+ const k=i.edisonGroup, forceChoice=level==='sni'||k===2||k>=4;
+ const q=forceChoice?choices([i.prompt,i.answer,...i.wrong]):{prompt:i.prompt,answer:i.answer,hint:'Első betű: '+i.answer[0],alternatives:[]};
+ if(k===5)q.context=edisonText.map(([en,hu])=>level==='sni'?en+' ('+hu+')':en).join(' ');
+ if(k<4)q.transcript=edisonGroups[k].help;
+ return q;
+ });
+};
+workbook['3c'].unshift(...edisonGroups);
+
 activate();
