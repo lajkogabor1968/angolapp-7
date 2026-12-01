@@ -60,9 +60,9 @@ function unit3Practice(){
   view.append(make('📊 Pontszám és oldalelhagyások',report,'action3'));
  }
  function fresh(i){
-  const previous=new Set(state.lastSets[i]||[]),bank=u3Banks[i],id=q=>q[0]+'|'+q[1],available=bank.filter(q=>!previous.has(id(q)));
+  const previous=new Set(state.lastSets[i]||[]),bank=u3Banks[i],id=q=>q[1].includes('___')?q[1].replace('___',q[2]):q[1],unique=[...new Map(shuffled(bank).map(q=>[id(q),q])).values()],available=unique.filter(q=>!previous.has(id(q)));
   // Sample without replacement; cycle over answers for a varied mixture of grammar forms.
-  const source=available.length>=N?available:bank,groups=new Map();
+  const source=available.length>=N?available:unique,groups=new Map();
   shuffled(source).forEach(q=>{if(!groups.has(q[2]))groups.set(q[2],[]);groups.get(q[2]).push(q)});
   const picked=[],keys=shuffled([...groups.keys()]);
   while(picked.length<N){for(const k of keys){const list=groups.get(k);if(list.length&&picked.length<N)picked.push(list.pop())}}
