@@ -260,20 +260,8 @@ function playNeuralFile(path,mine,onend,rate=1){
  const sources=['audio/neural-v1/'+path,neuralAudioBase+path];
  function open(){
   if(mine!==token)return;
-  if(attempt>=sources.length){
- const fallbackText=path.startsWith('teaching/')?neuralTeachingTexts[Number(path.match(/(\d+)\.mp3$/)?.[1])]:null;
- stopAudio();status.textContent='Az új hangfájl még nem elérhető.';
- const fallback=button('Korábbi hang meghallgatása',()=>{
-  stopAudio();status.textContent='Korábbi hang (átmeneti lehetőség).';
-  if(fallbackText&&'speechSynthesis' in window){
-   const u=new SpeechSynthesisUtterance(fallbackText);u.lang='en-GB';u.rate=rate;
-   const voices=window.speechSynthesis.getVoices();
-   const v=voices.find(x=>/^en-GB$/i.test(x.lang)&&/natural|neural|premium|enhanced|google/i.test(x.name))||voices.find(x=>/^en-GB$/i.test(x.lang));
-   if(v)u.voice=v;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);
-  }else if(!path.startsWith('teaching/')){player=new Audio('audio/'+path);player.playbackRate=rate;player.play().catch(()=>{status.textContent='A korábbi hang sem érhető el.'})}
- });
- status.append(document.createTextNode(' '),fallback);return;
-}
+  if(attempt>=sources.length){stopAudio();status.textContent='Az Emma hangfájl nem érhető el. Használd a kiejtési leírást.';return;}
+
   const a=new Audio(sources[attempt++]);player=a;a.playbackRate=rate;
   let handled=false;
   const fail=()=>{if(handled||mine!==token||player!==a)return;handled=true;a.pause();open()};
@@ -288,7 +276,7 @@ function speakTeachingText(en){
  if('speechSynthesis' in window)window.speechSynthesis.cancel();
  if(idx<0){el('soundStatus').textContent='Ehhez a mondathoz még nincs új hangfájl.';return;}
  const mine=token;
- playNeuralFile('teaching/'+idx+'.mp3',mine,()=>stopAudio(),slow||level==='sni'?.78:1);
+ playNeuralFile('teaching/'+idx+'.mp3',mine,()=>stopAudio(),slow?.78:1);
 }
 function teachingExample(parent,en,hu,phon=teachingPronunciation[en]){
  const row=node('div',undefined,'row teaching-example');
