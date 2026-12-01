@@ -128,7 +128,7 @@ for(const [en,hu] of skills){
 const wh=[["Where","Hol"],["When","Mikor"]];
 for(const [s,h] of [["he","ő (fiú)"],["she","ő (lány)"],["Tom","Tom"],["Anna","Anna"]]){
  for(const [en,hu] of [["born","született"],["at school","volt iskolában"],["at home","volt otthon"]]){
-  for(const [w,hw] of wh)add(11,hw+" "+hu+" "+h+"? ",w+" ___ "+s+" "+en+"?","was",["were","did"],"A be múlt idejével kérdőszó + was/were + alany a sorrend. Egyes szám harmadik személyben was.");
+  for(const [w,hw] of wh.filter(x=>en==="born"||x[0]==="When"))add(11,hw+" "+hu+" "+h+"?",w+" ___ "+s+" "+en+"?","was",["were","did"],"A be múlt idejével kérdőszó + was/were + alany a sorrend. Egyes szám harmadik személyben was.");
  }
  for(const [v,hu,obj] of [["live","élt",""],["work","dolgozott",""],["start","kezdte el","school"],["win","nyert","a prize"]]){
   for(const [w,hw] of wh)add(11,hw+" "+hu+" "+h+(obj==="school"?" az iskolát":obj==="a prize"?" egy díjat":"")+"?",w+" ___ "+s+" "+v+(obj?" "+obj:"")+"?","did",["was","does"],"Múltbeli cselekvésre kérdőszó + did + alany + alapige a sorrend.");
