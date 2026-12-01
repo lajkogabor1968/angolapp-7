@@ -10,7 +10,7 @@ function button(label,fn,cls){const b=node('button',label,cls);b.type='button';b
 function english(tag,t,cls){const n=node(tag,t,cls);n.lang='en';return n}
 function detail(label,parent){const d=node('details');d.append(node('summary',label));parent.append(d);return d}
 let activeAudio=null, player=null, token=0;
-function stopAudio(){token++;if(player){player.pause();player=null}if(activeAudio){activeAudio.textContent=activeAudio.dataset.idle;activeAudio.setAttribute('aria-label',activeAudio.dataset.label);activeAudio=null}el('soundStatus').textContent='';}
+function stopAudio(){token++;if('speechSynthesis' in window)window.speechSynthesis.cancel();if(player){player.pause();player=null}if(activeAudio){activeAudio.textContent=activeAudio.dataset.idle;activeAudio.setAttribute('aria-label',activeAudio.dataset.label);activeAudio=null}el('soundStatus').textContent='';}
 function play(b,group,from,to,id){const same=b===activeAudio;stopAudio();if(same)return;activeAudio=b;b.textContent=b.dataset.idle==='▶'?'■':'■ Leállítás';b.setAttribute('aria-label','Leállítás');const mine=token;const lesson=lessons.find(l=>l.id===id);if(!lesson||!lesson[group])return stopAudio();let i=from;
 // The full reading and every individual word use bundled MP3 recordings, not network TTS.
 function next(){if(mine!==token)return;if(i>to){stopAudio();return}
@@ -260,7 +260,20 @@ function playNeuralFile(path,mine,onend,rate=1){
  const sources=['audio/neural-v1/'+path,neuralAudioBase+path];
  function open(){
   if(mine!==token)return;
-  if(attempt>=sources.length){stopAudio();status.textContent='Az új, természetesebb hangfájl még nem érhető el. A kiejtési leírás továbbra is használható.';return;}
+  if(attempt>=sources.length){
+ const fallbackText=path.startsWith('teaching/')?neuralTeachingTexts[Number(path.match(/(\d+)\.mp3$/)?.[1])]:null;
+ stopAudio();status.textContent='Az új hangfájl még nem elérhető.';
+ const fallback=button('Korábbi hang meghallgatása',()=>{
+  stopAudio();status.textContent='Korábbi hang (átmeneti lehetőség).';
+  if(fallbackText&&'speechSynthesis' in window){
+   const u=new SpeechSynthesisUtterance(fallbackText);u.lang='en-GB';u.rate=rate;
+   const voices=window.speechSynthesis.getVoices();
+   const v=voices.find(x=>/^en-GB$/i.test(x.lang)&&/natural|neural|premium|enhanced|google/i.test(x.name))||voices.find(x=>/^en-GB$/i.test(x.lang));
+   if(v)u.voice=v;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);
+  }else if(!path.startsWith('teaching/')){player=new Audio('audio/'+path);player.playbackRate=rate;player.play().catch(()=>{status.textContent='A korábbi hang sem érhető el.'})}
+ });
+ status.append(document.createTextNode(' '),fallback);return;
+}
   const a=new Audio(sources[attempt++]);player=a;a.playbackRate=rate;
   let handled=false;
   const fail=()=>{if(handled||mine!==token||player!==a)return;handled=true;a.pause();open()};
