@@ -24,7 +24,7 @@ for(const l of lessons)for(const g of ['reading','short','vocab','listen']){
 }
 const texts=[...new Set([...Object.keys(teachingPronunciation),...edisonSentenceRows.flat().map(r=>r[0])])];
 texts.forEach((s,i)=>tasks['teaching/'+i+'.mp3']=s);
-const tests=new Function(testSrc+'\nreturn typeof assessments!=="undefined"?assessments:typeof tests!=="undefined"?tests:typeof testData!=="undefined"?testData:[]')();
+const tests=new Function(testSrc+'\nreturn assessmentBank')();
 for(const t of tests)for(const sec of t.sections||[])if(sec.audio&&sec.transcript)tasks[sec.audio.replace(/^audio\//,'')]=sec.transcript;
 console.log(JSON.stringify(tasks));
 """
