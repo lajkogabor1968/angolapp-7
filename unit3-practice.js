@@ -35,17 +35,36 @@ function unit3Practice(){
   const points=bestByStation.reduce((s,n)=>s+n,0), assignedMax=goal*N;
   return {earned,max,first,firstMax,points,assignedMax,bestByStation,percent:Math.round(100*points/assignedMax)};
  }
+ function assessment(){const sc=score();const done=Array.from({length:goal},(_,i)=>state.completed.includes(i)||state.history.some(r=>r.i===i)?N:state.active?.i===i?state.active.solvedCount:0).reduce((a,b)=>a+b,0);return DTMClasswork.evaluate({earned:sc.points,max:sc.assignedMax,done,total:sc.assignedMax,leaves:state.leaves,extraEarned:state.extra?.first||0,extraMax:state.extra?.items?.length||0});}
+ function extra(){
+  if(completed()!==goal)return map();
+  if(!state.extra||state.extra.index===state.extra.items.length){
+   const pool=u3Banks.slice(0,goal).flat().filter(q=>q[1].includes('___'));
+   const unique=[...new Map(shuffled(pool).map(q=>[q[1].replace('___',q[2]),q])).values()];
+   const prev=new Set(state.extra?.items?.map(q=>q[1].replace('___',q[2]))||[]);
+   const fresh=unique.filter(q=>!prev.has(q[1].replace('___',q[2])));
+   state.extra={items:(fresh.length>=20?fresh:unique).slice(0,20),index:0,first:0,misses:0,solved:false};store();
+  }
+  function drawExtra(){const a=state.extra;view.replaceChildren();hero('⭐ Extra – önálló mondatépítés','A kötelező pontszámod változatlan. Itt már nincs válaszlista!');view.append(make('📊 Kimutatás',report));
+   if(a.index===a.items.length){view.append(node('p','Extra eredmény: '+a.first+' / '+a.items.length+' pont.','rule3'),make('Új extra feladatok',extra,'action3'));return;}
+   const [hu,prompt,answer,wrong,why]=a.items[a.index],p=node('div',undefined,'card3'),input=node('input'),fb=node('p',''),next=node('div');input.lang='en';input.autocomplete='off';input.spellcheck=false;input.setAttribute('aria-label','A hiányzó angol szó');p.append(node('p',(a.index+1)+' / '+a.items.length),node('p',hu,'hu3'),node('p',prompt,'sentence3'),input);
+   function solved(){input.disabled=true;check.disabled=true;fb.textContent='✓ '+prompt.replace('___',answer)+' — '+why;next.replaceChildren(make('Következő →',()=>{a.index++;a.misses=0;a.solved=false;store();drawExtra()},'action3'))}
+   const normalize=s=>s.trim().replace(/[’‘]/g,"'").toLowerCase();
+   function verify(){if(a.solved||!input.value.trim())return;if(normalize(input.value)===normalize(answer)||(answer==='didn’t'&&normalize(input.value)==='did not')||(answer==='couldn’t'&&normalize(input.value)==='could not')||(answer==='can’t'&&['cannot','can not'].includes(normalize(input.value)))){if(!a.misses)a.first++;a.solved=true;store();solved()}else{a.misses++;store();fb.textContent='Gondold át! '+why}}
+   const check=make('Ellenőrzés',verify,'action3');input.addEventListener('keydown',e=>{if(e.key==='Enter')verify()});fb.setAttribute('role','status');p.append(check,fb,next);view.append(p);if(a.solved)solved();
+  }drawExtra();
+ }
  function reportRows(){return u3Data.slice(0,goal).map((d,i)=>{const hs=state.history.filter(r=>r.i===i),a=state.active?.i===i?state.active:null;return [i+1+'. '+d[1],hs.length?hs[0].first+'/'+N:a?a.first+'/'+N:'–',(hs.length||a)?Math.max(0,...hs.map(r=>r.first),a?.first||0)+'/'+N:'–',hs.length+(a?1:0),state.completed.includes(i)?'Hibátlan':a?'Folyamatban':hs.length?'Ismétlendő':'Nem kezdte el'];});}
  function downloadReport(){
   const q=v=>{let s=String(v??'');if(/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
-  const sc=score(),rows=[['Angolapp 7 – Grammar Quest'],['Név',state.name],['Osztály',state.className],['Mód',mode],['Kezdés',state.started||''],['Órai részpontszám (legjobb körök)',sc.points,sc.assignedMax],['Órai teljesítmény (%)',sc.percent],['Kijelölt állomások',goal],['Első körök pontszáma',sc.first,sc.assignedMax],['Minden megoldott feladat elsőre helyesen',sc.earned,sc.max],['Hibátlanul elsajátított pontok',completed()*N,sc.assignedMax],['Oldalelhagyások',state.leaves],[],['Küldetés','Első kör','Legjobb kör','Megkezdett körök','Állapot'],...reportRows(),[],['Kör','Állomás','Pont','Maximum','Befejezés'],...state.history.map((r,j)=>[j+1,r.i+1,r.first,N,r.time]),[],['Oldalelhagyás ideje','Típus','Állomás'],...state.leaveEvents.map(e=>[e.time,e.reason,e.station||'–'])];
+  const sc=score(),evaluation=assessment(),rows=[['Angolapp 7 – Grammar Quest'],['Név',state.name],['Osztály',state.className],['Mód',mode],['Kezdés',state.started||''],['Órai részpontszám (legjobb körök)',sc.points,sc.assignedMax],['Órai teljesítmény (%)',evaluation.percentText],['Elvégzett kötelező feladat',evaluation.done,evaluation.total],['Jegyjavaslat',evaluation.grade],['Indoklás',evaluation.reason],['Extra pont',evaluation.extraEarned,evaluation.extraMax],['Kijelölt állomások',goal],['Első körök pontszáma',sc.first,sc.assignedMax],['Minden megoldott feladat elsőre helyesen',sc.earned,sc.max],['Hibátlanul elsajátított pontok',completed()*N,sc.assignedMax],['Oldalelhagyások',state.leaves],[],['Küldetés','Első kör','Legjobb kör','Megkezdett körök','Állapot'],...reportRows(),[],['Kör','Állomás','Pont','Maximum','Befejezés'],...state.history.map((r,j)=>[j+1,r.i+1,r.first,N,r.time]),[],['Oldalelhagyás ideje','Típus','Állomás'],...state.leaveEvents.map(e=>[e.time,e.reason,e.station||'–'])];
   const blob=new Blob(['\ufeff'+rows.map(r=>r.map(q).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=node('a');a.href=url;a.download='angolapp7-3-gyakorlas-eredmeny.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
  }
  function report(){
   stopAudio();view.replaceChildren();hero('📊 Eredménykimutatás','Minden elsőre jó válasz 1 pont. A legjobb kör számít állomásonként; a még el nem végzett feladatok 0 pontot érnek. Az eredmény óraközben is letölthető.');
   const sc=score(),p=node('div',undefined,'card3');
   p.append(node('h4','Pontszámok'),node('p','Órai részpontszám: '+sc.points+' / '+sc.assignedMax+' pont ('+sc.percent+'%)','sentence3'),node('p','Első körök eredménye: '+sc.first+' / '+sc.assignedMax+' pont'),node('p','Minden megoldott feladat: '+sc.earned+' / '+sc.max+' pont'),node('p','Hibátlanul teljesített tananyag: '+completed()*N+' / '+sc.assignedMax+' pont'),node('p','Oldalelhagyások: '+state.leaves+' alkalom'));
-  const wrap=node('div');wrap.style.overflowX='auto';const table=node('table');table.style.cssText='width:100%;border-collapse:collapse;font-size:.95rem';const head=node('tr');['Küldetés','Első kör','Legjobb kör','Körök','Állapot'].forEach(s=>{const th=node('th',s);th.scope='col';th.style.cssText='padding:.55rem;text-align:left;background:#e2edf9';head.append(th)});table.append(head);
+  const gradeBox=node('div',undefined,'rule3');DTMClasswork.panel(gradeBox,assessment());p.append(gradeBox);if(completed()===goal)p.append(make('⭐ Extra – nehezebb, önálló feladatok',extra,'action3'));const wrap=node('div');wrap.style.overflowX='auto';const table=node('table');table.style.cssText='width:100%;border-collapse:collapse;font-size:.95rem';const head=node('tr');['Küldetés','Első kör','Legjobb kör','Körök','Állapot'].forEach(s=>{const th=node('th',s);th.scope='col';th.style.cssText='padding:.55rem;text-align:left;background:#e2edf9';head.append(th)});table.append(head);
   reportRows().forEach(row=>{const tr=node('tr');row.forEach(s=>{const td=node('td',String(s));td.style.cssText='padding:.55rem;border-bottom:1px solid #c3d6ed';tr.append(td)});table.append(tr)});wrap.append(table);p.append(wrap);
   const logs=node('details');logs.append(node('summary','Oldalelhagyások részletei'));if(!state.leaveEvents.length)logs.append(node('p','Nem történt észlelt oldalelhagyás.'));state.leaveEvents.forEach(e=>logs.append(node('p',new Date(e.time).toLocaleString('hu-HU')+' – '+e.reason+(e.station?' · '+e.station+'. állomás':''))));p.append(logs,node('p','Az adatokat ez a böngésző tárolja. Az oldalelhagyás nem bizonyít csalást; böngészőlap-váltást, elrejtést és kilépést jelez.','small3'),make('⬇ Eredmény letöltése (CSV)',downloadReport,'action3'),make('← Pályatérkép',map));view.append(p);
  }
@@ -58,7 +77,7 @@ function unit3Practice(){
     const b=make('',()=>passed?report():stage(i),'station');b.disabled=!unlocked;
     b.append(node('span',icon,'sym'),node('span',(i+1)+'. '+title),node('span',passed?'✓ 20/20':unlocked?(state.active?'▶ Folytatás':'▶ 20 mondat'):'🔒 Zárva','small3'));m.append(b);
   });view.append(m);
-  if(completed()===goal)view.append(node('p','🏆 Minden küldetést hibátlanul teljesítettél!','rule3'));
+  if(completed()===goal)view.append(node('p','🏆 Minden küldetést hibátlanul teljesítettél!','rule3'),make('⭐ Extra – nehezebb, önálló feladatok',extra,'action3'));
   view.append(make('📊 Pontszám és oldalelhagyások',report,'action3'));
  }
  function fresh(i){
