@@ -21,7 +21,7 @@ function bookLessonFinder(){const root=el('tabs');const old=document.getElementB
 function activate(){stopAudio();round=null;content.replaceChildren();document.body.classList.toggle('sni',level==='sni');el('level').value=level;el('chapters').replaceChildren();lessons.forEach((l,i)=>{const b=button(l.title,()=>{unit=i;tab=0;save('lesson',current().id);activate()});b.setAttribute('aria-current',String(unit===i));el('chapters').append(b)});sectionNav();bookLessonFinder();el('lesson').textContent=tab===10?'Teszt és témazáró':tab===8?'Egyéni gyakorlás':current().title;el('theme').textContent=tab===8||tab===10?'':current().theme;if(tab===0)reading();else if(tab===1)vocabulary();else if(tab===2)grammar();else if(tab===8)customSetup();else if(tab===9)workbookHome();else if(tab===10)assessmentsHome();else introduction()}
 function readingRows(parent,group){const rows=current()[group],bar=node('div',undefined,'reader-tools'),list=node('div',undefined,'sentences');const help=button('Fordítás és kiejtés',()=>setHelp(help.getAttribute('aria-pressed')!=='true'));function setHelp(v){help.setAttribute('aria-pressed',String(v));list.classList.toggle('with-help',v)}setHelp(level!=='normal');bar.append(listenButton(group,0,rows.length-1,'▶ Felolvasás','Teljes olvasmány felolvasása'),help);parent.append(bar,list);rows.forEach(([en,hu,phon],i)=>{const r=node('div',undefined,'row audio-row'),w=node('div');w.append(english('p',en,'en'),node('p',hu,'translation'),node('p',phon,'phon'));r.append(w,listenButton(group,i,i,'▶','Felolvasás: '+en));list.append(r)})}
 function audioHeading(t){const h=node('div',undefined,'audio-heading');h.append(node('h3',t),speedSwitch());content.append(h)}
-function reading(){if(current().id==='3c')edisonRoute();audioHeading('Olvasmány');if(level==='sni'){readingRows(content,'short');readingRows(detail('Hosszabb olvasmány',content),'reading')}else readingRows(content,'reading');content.append(node('p','A magyar betűs kiejtés közelítő segítség; a pontosabb hangzáshoz hallgasd meg a felolvasást.','note'));const [t,p,e]=current().talk;detail('Beszédgyakorlat · '+t,content).append(node('p',p),english('p',e,'en'))}
+function reading(){if(current().id==='3c')edisonRoute();if(current().id==='3d')page28Route();audioHeading('Olvasmány');if(level==='sni'){readingRows(content,'short');readingRows(detail('Hosszabb olvasmány',content),'reading')}else readingRows(content,'reading');content.append(node('p','A magyar betűs kiejtés közelítő segítség; a pontosabb hangzáshoz hallgasd meg a felolvasást.','note'));const [t,p,e]=current().talk;detail('Beszédgyakorlat · '+t,content).append(node('p',p),english('p',e,'en'))}
 function shuffled(xs){const a=xs.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function choices([prompt,answer,...wrong],extra={}){return {prompt,answer,options:shuffled([answer,...shuffled([...new Set(wrong.filter(w=>w!==answer))]).slice(0,level==='sni'?1:2)]),...extra}}
 const vocabKey=(l,i)=>l.id+'|'+l.vocab[i][0]+'|'+l.vocab[i][1];const difficultWords=()=>load('vocabDifficult',{});
@@ -105,5 +105,79 @@ workbookItems=function(g){
  });
 };
 workbook['3c'].unshift(...edisonGroups);
+
+
+/* 3D · Munkafüzet 28. oldal: szókincs, párbeszéd, szórend és hétvége. */
+const page28Rules=[
+ 'Szókincs: died = meghalt; award = díj; career = pályafutás; ship = hajó.',
+ 'Past Simple kérdés: kérdőszó + did + alany + alapige? What did you do? A be múlt ideje: Where were you? Was it fun?',
+ 'Could + alapige: My sister could rollerblade. Időhatározó az elején vagy a végén is állhat.'
+];
+const page28Make=(id,title,help,rows)=>({id:'tk3d-'+id,title:'28. o. · '+title,help,items:rows.map(([prompt,answer,wrong,alternatives=[]])=>({prompt,answer,wrong,alternatives}))});
+const page28A=page28Make('a','A · Életrajzi szókincs',page28Rules[0],[
+ ['My brother’s first documentary won an ___.','award',['career','ship','died']],
+ ['That ___ is huge! There are restaurants and a swimming pool on it.','ship',['award','career','died']],
+ ['Albert Einstein was a famous scientist. He ___ in 1955.','died',['career','award','ship']],
+ ['My sister began her ___ as a police officer.','career',['ship','award','died']]
+]);
+const page28B=page28Make('b','B · Párbeszédek', 'Olvasd el a kérdés előtti és utáni mondatot is!',[
+ ['Carol: I called twice yesterday, but you weren’t at home. ___ / Linda: My cousins are visiting, and I’m very busy!','Where were you?',['Did you have fun there?','When did you get it?']],
+ ['Carol: I see. ___ / Linda: In the afternoon, we went shopping.','So, what did you do yesterday?',['Where were you?','Could you ride a bike when you were nine, Grandpa?']],
+ ['Linda: We went to the new amusement park. / Carol: Wow! ___ / Linda: Yes, we did! We enjoyed it a lot.','Did you have fun there?',['When did you get it?','What happened?']],
+ ['Grandpa: Hey, Jim. You look sad. ___ / Jim: I can’t ride my new bike.','What happened?',['Did you have fun there?','Where were you?']],
+ ['Grandpa: Is that your new bike? It looks great! ___ / Jim: Mum and Dad bought it for my birthday.','When did you get it?',['What happened?','Where were you?']],
+ ['Jim: Mum and Dad bought it for my birthday. ___ / Grandpa: Yes, I could. But I couldn’t paint like you.','Could you ride a bike when you were nine, Grandpa?',['Did you have fun there?','Where were you?']]
+]);
+const page28C=page28Make('c','C · Rakd sorrendbe a szavakat!',page28Rules[1]+' '+page28Rules[2],[
+ ['she / rollerblade / my sister / when / could / seven / was','My sister could rollerblade when she was seven.',['My sister rollerblade could when she was seven.','Could my sister rollerblade when she was seven.'],['When she was seven, my sister could rollerblade.']],
+ ['did / last / you / what / do / Saturday / ?','What did you do last Saturday?',['What you did do last Saturday?','What did you did last Saturday?']],
+ ['was / famous / Christopher Columbus / a / explorer','Christopher Columbus was a famous explorer.',['Christopher Columbus a famous explorer was.','Christopher Columbus were a famous explorer.']],
+ ['at / we / the / ate / new / last / restaurant / night','We ate at the new restaurant last night.',['We eat at the new restaurant last night.','We at the new restaurant ate last night.'],['Last night we ate at the new restaurant.']],
+ ['did / Captain Cook / die / when / ?','When did Captain Cook die?',['When did Captain Cook died?','When Captain Cook did die?']]
+]);
+const page28D=page28Make('d','D · Hétvégi élmények – válaszminták','A munkafüzet saját élményre kérdez rá. Itt a nyelvtanilag helyes mintaválaszt keresd; a saját élményed ettől eltérhet.',[
+ ['Where did you go last weekend?','I went to the park.',['I go to the park last weekend.','Yes, it was.']],
+ ['Who was with you?','My friend was with me.',['My friend were with me.','I went to the park.']],
+ ['What did you do there?','We played basketball.',['We play basketball yesterday.','Yes, I did.']],
+ ['Was it fun?','Yes, it was.',['Yes, it did.','Yes, it were.']],
+ ['Did you like it there?','Yes, I did.',['Yes, I was.','Yes, I do.']]
+]);
+const page28Extra=page28Make('extra','Plusz gyakorlás · hétvége és múlt idő','Új példák a 28. oldal nyelvtanához.',[
+ ['Hol voltál tegnap?','Where were you yesterday?',['Where did you were yesterday?','Where was you yesterday?']],
+ ['Tegnap nem mentem vásárolni.','I didn’t go shopping yesterday.',['I didn’t went shopping yesterday.','I wasn’t go shopping yesterday.'],['Yesterday I didn’t go shopping.','I did not go shopping yesterday.','Yesterday I did not go shopping.']],
+ ['Could you ride a bike when you were six?','Yes, I could.',['Yes, I can.','Yes, I did.']],
+ ['When ___ you get your new bike?','did',['was','were']],
+ ['Last weekend we ___ (eat) at a restaurant.','ate',['eated','eat']],
+ ['A brother and sister are visiting us. They are our ___. (unokatestvérek)','cousins',['parents','neighbours']],
+ ['How do you say vidámpark?','amusement park',['shopping centre','swimming pool']],
+ ['Did you have fun?','No, I didn’t.',['No, I wasn’t.','No, I don’t.']]
+]);
+const page28Groups=[page28A,page28B,page28C,page28D,page28Extra];
+const page28PreviousItems=workbookItems;
+workbookItems=function(g){
+ if(!g.id.startsWith('tk3d-'))return page28PreviousItems(g);
+ return g.items.map(i=>{
+ const written=level!=='sni'&&(g.id.endsWith('-c')||i.page28Kind==='c'||(level==='normal'&&(g.id.endsWith('-a')||i.page28Kind==='a')));
+ const q=written?{prompt:i.prompt,answer:i.answer,alternatives:i.alternatives||[],hint:'Első szó / betű: '+i.answer.split(' ')[0]}:choices([i.prompt,i.answer,...i.wrong]);
+ q.transcript=i.page28Rule||g.help;
+ return q;
+ });
+};
+workbook['3d']=[...page28Groups,...(workbook['3d']||[]).filter(g=>!['28A','28B','28C','28D'].includes(g.id))];
+function page28Route(){
+ const p=node('section',undefined,'panel');content.append(p);
+ p.append(node('h3','3D · Looking back – Munkafüzet 28. oldal'),node('p','Kb. 45 perces ismétlőóra: szókincs, párbeszédek, szórend, múlt idő és hétvégi élmények. A feladatok azonnal javíthatók.'));
+ const rules=detail('Rövid ismétlés és szószedet',p);rules.open=true;page28Rules.forEach(x=>rules.append(node('p',x)));
+ const words=detail('További hasznos szavak',p);
+ [['documentary','dokumentumfilm'],['scientist','tudós'],['police officer','rendőr'],['amusement park','vidámpark'],['cousin','unokatestvér'],['ride a bike','biciklizik'],['rollerblade','görkorcsolyázik'],['have fun','jól érzi magát']].forEach(([a,b])=>words.append(node('p',a+' – '+b)));
+ const counts=level==='sni'?[3,4,3,3,3]:level==='btmn'?[4,5,4,4,5]:[4,6,5,5,6];
+ const items=page28Groups.flatMap((g,i)=>g.items.slice(0,counts[i]).map(x=>({...x,page28Kind:['a','b','c','d','extra'][i],page28Rule:g.help})));
+ const route={id:'tk3d-route',title:'28. o. · Órai gyakorlás',items,help:'A 28. oldal feladatai.'};
+ function start(g){tab=9;activate();workbookGroup=g;startRound(workbookItems(g))}
+ p.append(node('h4','Órai útvonal'),node('p',items.length+' feladat · hibajavítás, százalékos eredmény és ismétlés.'),button('Órai gyakorlás indítása · '+items.length+' feladat',()=>start(route),'primary'));
+ const more=detail('Feladatcsoportok külön-külön',p);
+ page28Groups.forEach(g=>more.append(node('p',g.title+' · '+g.items.length+' feladat'),button('Indítás: '+g.title,()=>start(g))));
+ p.append(node('p','A D feladatnál saját, igaz hétvégi élményeidet szóban is elmondhatod a minták alapján. A rendszer csak a zárt nyelvtani feladatokat pontozza.','note'));
+}
 
 activate();
