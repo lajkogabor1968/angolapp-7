@@ -119,6 +119,21 @@ for(const [s,h,poss] of [["He","Ő (fiú)","his"],["She","Ő (lány)","her"],["T
  for(const [day,hu] of [["25 June","június 25-én"],["12 May","május 12-én"],["3 April","április 3-án"],["8 March","március 8-án"],["10 July","július 10-én"]])add(11,h+" "+hu+" született.",s+" was born ___ "+day+".","on",["in","at"],"Pontos dátum előtt on áll.");
  for(const [age,ha] of [["six","hat"],["seven","hét"],["eight","nyolc"],["nine","kilenc"],["ten","tíz"]])add(11,h+" "+ha+"éves korában kezdett úszni.",s+" started swimming ___ the age of "+age+".","at",["on","in"],"Életkor: at the age of "+age+".");
 }
+
+for(const [en,hu] of skills){
+ for(const [t,h] of [["at the age of six","hatéves korodban"],["last year","tavaly"]]){
+  add(6,"Tudtál "+hu+" "+h+"?","___ you "+en+" "+t+"?","Could",["Can","Did"],"Múltbeli képességre Could-dal kérdezünk. Utána az alany és az alapige áll.");
+ }
+}
+const wh=[["Where","Hol"],["When","Mikor"]];
+for(const [s,h] of [["he","ő (fiú)"],["she","ő (lány)"],["Tom","Tom"],["Anna","Anna"]]){
+ for(const [en,hu] of [["born","született"],["at school","volt iskolában"],["at home","volt otthon"]]){
+  for(const [w,hw] of wh)add(11,hw+" "+hu+" "+h+"? ",w+" ___ "+s+" "+en+"?","was",["were","did"],"A be múlt idejével kérdőszó + was/were + alany a sorrend. Egyes szám harmadik személyben was.");
+ }
+ for(const [v,hu,obj] of [["live","élt",""],["work","dolgozott",""],["start","kezdte el","school"],["win","nyert","a prize"]]){
+  for(const [w,hw] of wh)add(11,hw+" "+hu+" "+h+(obj==="school"?" az iskolát":obj==="a prize"?" egy díjat":"")+"?",w+" ___ "+s+" "+v+(obj?" "+obj:"")+"?","did",["was","does"],"Múltbeli cselekvésre kérdőszó + did + alany + alapige a sorrend.");
+ }
+}
 return banks.map(b=>[...new Map(b.map(q=>[q[0]+"|"+q[1],q])).values()]);
 }
 const u3Banks=unit3Banks();
