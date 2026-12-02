@@ -14,7 +14,7 @@ function unit3Practice(){
  const store=()=>save(key,state);
  const make=(label,fn,cls='secondary3')=>button(label,fn,cls);
  let away=false;
- function departure(reason){if(!state.started||state.ended||away)return;away=true;state.leaves++;state.leaveEvents.push({time:new Date().toISOString(),reason,station:state.active?state.active.i+1:null});store();}
+ function departure(reason){if(!state.started||state.ended||away)return;away=true;state.leaves++;state.leaveEvents.push({time:new Date().toISOString(),reason,station:state.active?state.active.i+1:null});store();const live=root.querySelector('[data-live-leaves]');if(live)live.textContent='Oldalelhagyások: '+state.leaves+' alkalom';}
  function visible(){if(document.visibilityState==='hidden')departure('Másik lap / alkalmazás');else away=false;}
  function hide(){departure('Lap bezárása vagy újratöltése');}
  function showPage(){if(document.visibilityState==='visible')away=false;}
@@ -24,8 +24,8 @@ function unit3Practice(){
  const nextStation=()=>state.completed.length;
  function hero(title,sub){
   const h=node('div',undefined,'hero'),tag=node('div','UNIT 3  /  GRAMMAR QUEST','tag3');
-  h.append(tag,node('h3',title),node('p',sub),node('p','🏅 '+completed()+' / '+goal+' hibátlan küldetés · Oldalelhagyás: '+state.leaves));
-  const track=node('div',undefined,'track'),fill=node('span');fill.style.width=(100*completed()/goal)+'%';track.append(fill);h.append(track);view.append(h);
+  h.append(tag,node('h3',title),node('p',sub),node('p','🏅 '+completed()+' / '+goal+' hibátlan küldetés'));
+  const live=node('p','Oldalelhagyások: '+state.leaves+' alkalom');live.dataset.liveLeaves='1';live.setAttribute('role','status');live.style.cssText='font-weight:700;border:1px solid currentColor;border-radius:8px;padding:8px';h.append(live);const track=node('div',undefined,'track'),fill=node('span');fill.style.width=(100*completed()/goal)+'%';track.append(fill);h.append(track);view.append(h);
  }
  function score(){
   let earned=0,max=0,first=0,firstMax=0;const seen=new Set();
