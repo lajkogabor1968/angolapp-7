@@ -62,7 +62,7 @@ function unit3Practice(){
  }
  function report(){
   stopAudio();view.replaceChildren();hero('📊 Eredménykimutatás','Minden elsőre jó válasz 1 pont. A legjobb kör számít állomásonként; a még el nem végzett feladatok 0 pontot érnek. Az eredmény óraközben is letölthető.');
-  const sc=score(),p=node('div',undefined,'card3');
+  const sc=score(),p=node('div',undefined,'card3');p.append(node('p','Értékelési mód: '+({normal:'Egyik sem',sni:'SNI',btmn:'BTMN'}[mode])+' · Azonos feladatszám és pontmaximum.','rule3'));
   p.append(node('h4','Pontszámok'),node('p','Órai részpontszám: '+sc.points+' / '+sc.assignedMax+' pont ('+sc.percent+'%)','sentence3'),node('p','Első körök eredménye: '+sc.first+' / '+sc.assignedMax+' pont'),node('p','Minden megoldott feladat: '+sc.earned+' / '+sc.max+' pont'),node('p','Hibátlanul teljesített tananyag: '+completed()*N+' / '+sc.assignedMax+' pont'),node('p','Oldalelhagyások: '+state.leaves+' alkalom'));
   const gradeBox=node('div',undefined,'rule3');DTMClasswork.panel(gradeBox,assessment());p.append(gradeBox);if(completed()===goal)p.append(make('⭐ Extra – nehezebb, önálló feladatok',extra,'action3'));const wrap=node('div');wrap.style.overflowX='auto';const table=node('table');table.style.cssText='width:100%;border-collapse:collapse;font-size:.95rem';const head=node('tr');['Küldetés','Első kör','Legjobb kör','Körök','Állapot'].forEach(s=>{const th=node('th',s);th.scope='col';th.style.cssText='padding:.55rem;text-align:left;background:#e2edf9';head.append(th)});table.append(head);
   reportRows().forEach(row=>{const tr=node('tr');row.forEach(s=>{const td=node('td',String(s));td.style.cssText='padding:.55rem;border-bottom:1px solid #c3d6ed';tr.append(td)});table.append(tr)});wrap.append(table);p.append(wrap);
@@ -117,7 +117,7 @@ function unit3Practice(){
    stopAudio();view.replaceChildren();hero(icon+' '+title,'Küldetés '+(i+1)+' · '+(a.idx+1)+' / '+N+' · Elsőre jó: '+a.first+' pont');
    view.append(make('← Pályatérkép (mentés)',map),make('📊 Órai részpontszám',report),node('p','Eddigi órai pont: '+score().points+' / '+score().assignedMax+' ('+score().percent+'%)','small3'));
    const [hu,prompt,answer,wrong,why]=a.items[a.idx];
-   const p=node('div',undefined,'card3'),hint=node('details');hint.append(node('summary','💡 Segítség – a szabály magyarul'),node('p',rule,'rule3'));hint.open=mode!=='normal';p.append(hint,node('p',hu,'hu3'));
+   const p=node('div',undefined,'card3'),hint=node('details');hint.append(node('summary','💡 Segítség – a szabály magyarul'),node('p',rule,'rule3'));hint.open=mode!=='normal';if(mode!=='normal'){hint.append(node('p','Mintamondat: '+model[0],'sentence3'),node('p',model[1],'hu3'));hint.append(node('p',mode==='sni'?'1. Olvasd el a magyar mondatot. 2. Keresd meg az időre vagy személyre utaló szavakat. 3. Nézd meg a mintát. 4. Válaszd ki vagy rakd össze a megfelelő alakot.':'Keresd meg a mondat nyelvtani jelzéseit, majd hasonlítsd össze a mintával.','small3'));}p.append(hint,node('p',hu,'hu3'));
    if(prompt)p.append(node('p',prompt,'sentence3'));
    const choices=node('div',undefined,'choices3'),feedback=node('div',undefined,'feedback3'),next=node('div');feedback.setAttribute('role','status');feedback.hidden=true;
    function showCorrect(){
@@ -139,7 +139,7 @@ function unit3Practice(){
     cards.forEach(v=>{const b=make(v.word,()=>{selected.push(v);b.disabled=true;build();if(selected.length===answer.length){const ok=selected.every((x,j)=>x.word===answer[j]);check(ok);if(!ok)reset()}},'tile3');choices.append(b)});
     p.append(choices,make('Újrakezdem a mondatot',()=>{if(!a.solved)reset()}));build();
    }else{
-    const options=shuffled([answer,...wrong.split('|').slice(0,mode==='normal'?2:1)]);
+    const options=shuffled([answer,...wrong.split('|').slice(0,2)]);
     options.forEach(v=>{const b=make(v,()=>{if(v!==answer)b.disabled=true;check(v===answer)},'tile3');choices.append(b)});p.append(choices);
    }
    p.append(feedback,next);view.append(p);if(a.solved)showCorrect();else if(a.misses){feedback.hidden=false;feedback.className='feedback3 try3';feedback.textContent='Korábban már próbálkoztál ezzel a mondattal. '+why;}
