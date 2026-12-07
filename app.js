@@ -35,7 +35,7 @@ function readingUnit(parent,[en,hu,phon],{showMeaning=true,showPronunciation=tru
  const row=node('div',undefined,'reading-unit');
  row.append(english('p',en,'en'));
  if(showMeaning&&hu) inlineMeaning(row,en,hu);
- if(showPronunciation&&phon)row.append(node('p',phon,'phon'));
+ if(showPronunciation&&phon){const pronunciation=node('p','Kiejtés: '+phon,'phon');pronunciation.lang='hu';row.append(pronunciation);}
  parent.append(row);return row;
 }
 let activeAudio=null, player=null, token=0;
@@ -61,7 +61,7 @@ function famousHungarians(){
  const speaking=(text,path,rate=1,st=el('soundStatus'))=>{stopAudio();const mine=++voiceToken;const fallback=()=>{if(mine!==voiceToken)return;const synth=window.speechSynthesis;const voices=synth?.getVoices()||[];const voice=voices.find(v=>/^en[-_]GB$/i.test(v.lang))||voices.find(v=>/^en(?:[-_]|$)/i.test(v.lang));if(!voice||!window.SpeechSynthesisUtterance){st.textContent='Most nincs elérhető angol hang. Használd a kiejtési segítséget!';return}const u=new SpeechSynthesisUtterance(text);u.lang=voice.lang;u.voice=voice;u.rate=rate*.9;u.onerror=()=>{st.textContent='A felolvasás nem indítható.'};synth.speak(u)};
  if(!path){fallback();return}const a=new Audio('audio/neural-v1/hu-famous/'+path+'.mp3');player=a;a.playbackRate=rate;let failed=false;const fail=()=>{if(failed||mine!==voiceToken||player!==a)return;failed=true;a.pause();player=null;fallback()};a.onerror=fail;a.play().catch(fail)};
  const stop=()=>{voiceToken++;stopAudio()};const go=(label,fn)=>button(label,()=>{stop();fn()},'primary');
- function textRow(parent,r,path){const box=node('div',undefined,'row');readingUnit(box,[r[0],r[1],r[2]?'Kiejtés: '+r[2]:'']);const bar=node('div',undefined,'actions');bar.append(button('▶ Hallgasd meg',()=>speaking(r[0],path)),button('▶ Lassabban',()=>speaking(r[0],path,.78)),button('■',stop));box.append(bar);parent.append(box)}
+ function textRow(parent,r,path){const box=node('div',undefined,'row');readingUnit(box,r);const bar=node('div',undefined,'actions');bar.append(button('▶ Hallgasd meg',()=>speaking(r[0],path)),button('▶ Lassabban',()=>speaking(r[0],path,.78)),button('■',stop));box.append(bar);parent.append(box)}
  function screen(title,caption){stop();content.replaceChildren(node('h3',title));if(caption)content.append(node('p',caption,'note'));if(started){const p=node('progress');p.max=peopleCount+vocabCount+tasks.length+1;p.value=phase==='learn'?Math.max(0,page):phase==='words'?peopleCount+step:phase==='tasks'?peopleCount+vocabCount+step:phase==='talk'?p.max-1:p.max;p.setAttribute('aria-label','A küldetés jelenlegi lépése');content.append(p)}}
  function mini(parent,q){const box=node('div',undefined,'panel');box.append(node('h4',q[0]));const opts=node('div',undefined,'options'),status=node('p','');status.setAttribute('role','status');let solved=false;for(const value of shuffled([q[1],...q.slice(2,m==='sni'?3:4)])){const b=button(value,()=>{if(solved)return;if(value===q[1]){solved=true;status.textContent='✓ Helyes! '+q[1];opts.querySelectorAll('button').forEach(x=>x.disabled=true)}else{b.disabled=true;status.textContent='Próbáld újra!'}});opts.append(b)}box.append(opts,status);parent.append(box)}
  function home(){screen('Who are they? · Kik ők?','Nincs szükséged erős angoltudásra. A magyar jelentés és a kiejtés végig segít.');const p=node('div',undefined,'panel');p.append(node('p',l.people.map(p=>p.icon).join(' ')),node('p',peopleCount+' híres magyar titkos aktája vár rád. Hallgasd meg a mondatokat, tanuld meg a szavakat, majd fejtsd meg a kódot!'),node('p','Tanulás → szókártyák → játékos feladatok → saját bemutatkozás → eredmény. Kb. 45 perc.'));content.append(p,go('Indulok a küldetésre →',()=>{started=Date.now();page=0;learn()}));const jump=detail('Portrék név szerint',content);jump.append(node('p','Válassz valakit a gyors áttekintéshez!'));for(const [i,p] of l.people.entries())jump.append(button(p.hu,()=>{page=i;browse()}));}
@@ -99,7 +99,9 @@ function readingRows(parent,group){
  bar.append(listenButton(group,0,rows.length-1,'▶ Felolvasás','Teljes olvasmány felolvasása'),all,help);parent.append(bar,list);
  rows.forEach((source,i)=>{
   const [en]=source,r=node('div',undefined,'row audio-row'),w=node('div');
-  for(const sentence of readingSentencePairs.get(en)||[source])readingUnit(w,sentence);
+  const sentences=readingSentencePairs.get(en)||[source];
+  for(const sentence of sentences)readingUnit(w,sentence);
+  if(sentences.length>1)w.append(node('small','A két mondathoz közös felolvasás tartozik.','note'));
   r.append(w,listenButton(group,i,i,'▶','Felolvasás: '+en));list.append(r);
  });
  list.addEventListener('toggle',syncAll,true);syncAll();
@@ -126,7 +128,7 @@ function introduction(){const items=questions();content.append(node('h3',section
 function developmentalPractice(){const l=current();content.append(node('h3','Fejlesztő gyakorlás'),node('p',level==='sni'?'Egyszerre csak egy rövid feladat. Két lehetőségből választhatsz. A köröket annyiszor ismételheted, ahányszor szeretnéd.':'Rövid körök, fokozatos nehezítéssel. A segítség szükség esetén megnyitható.','note'));const groups=[['Angol szavak felismerése','enhu'],['Magyar szavak angolul','huen'],['Hallás utáni felismerés','listen'],['Vegyes ismétlés','mixed']];if(level==='btmn')groups.push(['Szavak önálló beírása','write']);for(const [title,kind] of groups)content.append(button(title,()=>startRound(shuffled(l.vocab.map((_,i)=>i)).slice(0,level==='sni'?5:8).map(i=>wordQuestion(i,kind,l)))));}
 function startRound(items,review=false){round={items,index:0,first:0,fixed:0,missed:[],attempts:0,review,unscored:0};show()}
 function show(){stopAudio();content.replaceChildren();if(round.index>=round.items.length){finish();return}const q=round.items[round.index],total=round.items.length,title=node('h3',sections[tab]+' · '+(round.index+1)+' / '+total);title.tabIndex=-1;content.append(title);title.focus({preventScroll:true});const meter=node('progress');meter.max=total;meter.value=round.index;meter.setAttribute('aria-label','Teljesített feladat');content.append(meter);if(q.read){const d=detail('Olvasmány megnyitása',content);d.open=tab===3||level==='sni';(lessons.find(l=>l.id===q.lessonId)||current())[level==='sni'&&!/^[12][abcd]$/.test(q.lessonId)?'short':'reading'].forEach(source=>{for(const sentence of readingSentencePairs.get(source[0])||[source])readingUnit(d,sentence,{showMeaning:tab===3,showPronunciation:false})})}const label=node('p',q.prompt,'question');label.id='taskPrompt';content.append(label);if(level!=='normal'){const hint=level==='sni'?content:detail('Hogyan kezdjem?',content);hint.append(node('p',q.options?'Olvasd el a kérdést. Nézd meg a válaszokat egyenként. Koppints arra, amelyik szerinted helyes.': 'Olvasd el a kérdést. Írd be a hiányzó választ, majd nyomd meg az Ellenőrzés gombot.','note'));if(q.hint)hint.append(node('p',q.hint,'note'));}const gated=q.audio!==undefined&&/^[12][abcd]$/.test(q.lessonId);let heard=!gated, audioNote, skipSound;
-if(q.audio!==undefined||q.wordAudio!==undefined){const bar=node('div',undefined,'reader-tools'),g=q.audio!==undefined?'listen':'vocab',i=q.audio??q.wordAudio;bar.append(listenButton(g,i,i,'▶ Meghallgatás','Hangrészlet meghallgatása',q.lessonId,()=>{if(gated&&!completed){heard=true;box.querySelectorAll('button').forEach(b=>b.disabled=false);audioNote.textContent='Most válaszolhatsz.';skipSound.hidden=true}}),speedSwitch());content.append(bar);if(gated){audioNote=node('p','Hallgasd végig a hangot, utána válaszolhatsz.','note');content.append(audioNote)}}if(q.context)content.append(english('p',q.context,'en'));if(q.contextReading){const d=detail('Olvasmány megnyitása',content);d.open=true;q.contextReading.forEach(row=>readingUnit(d,row,{showPronunciation:false}));}const box=node('div',undefined,'options'),feedback=node('div',undefined,'status'),actions=node('div',undefined,'actions');feedback.setAttribute('role','status');content.append(box,feedback,actions);let completed=false,input;
+if(q.audio!==undefined||q.wordAudio!==undefined){const bar=node('div',undefined,'reader-tools'),g=q.audio!==undefined?'listen':'vocab',i=q.audio??q.wordAudio;bar.append(listenButton(g,i,i,'▶ Meghallgatás','Hangrészlet meghallgatása',q.lessonId,()=>{if(gated&&!completed){heard=true;box.querySelectorAll('button').forEach(b=>b.disabled=false);audioNote.textContent='Most válaszolhatsz.';skipSound.hidden=true}}),speedSwitch());content.append(bar);if(gated){audioNote=node('p','Hallgasd végig a hangot, utána válaszolhatsz.','note');content.append(audioNote)}}if(q.context)content.append(english('p',q.context,'en'));if(q.contextReading){const d=detail('Olvasmány megnyitása',content);d.open=true;q.contextReading.forEach(([en,hu,phon])=>teachingExample(d,en,hu,phon));}const box=node('div',undefined,'options'),feedback=node('div',undefined,'status'),actions=node('div',undefined,'actions');feedback.setAttribute('role','status');content.append(box,feedback,actions);let completed=false,input;
 function done(correct,reveal=false,skip=false){if(completed||(!heard&&!skip))return;if(skip){round.unscored++;stopAudio()}if(skipSound)skipSound.disabled=true;if(!correct&&!reveal){if(round.attempts++===0){round.missed.push(q);if(q.wordKey){const hard=difficultWords();hard[q.wordKey]=true;save('vocabDifficult',hard)}}feedback.className='retry';feedback.textContent='Még nem pontos. Próbáld újra!';if(!actions.childElementCount)actions.append(button('Segítség – helyes válasz megmutatása',()=>{feedback.textContent='Minta: '+q.answer+' · Most te válaszd ki vagy írd be a helyes választ!';if(input)input.focus()}));if(input)input.focus();return}completed=true;if(q.wordKey){const hard=difficultWords();hard[q.wordKey]=!(correct&&!round.attempts);save('vocabDifficult',hard)}if(correct&&!round.attempts)round.first++;if(correct&&round.attempts)round.fixed++;box.querySelectorAll('button,input').forEach(b=>b.disabled=true);feedback.className=correct?'success':'retry';feedback.textContent=skip?'A hallásértést nem pontozzuk. ':(correct?(round.attempts?'Sikerült javítanod! ':'Helyes! '):'Megoldás: ')+q.answer;if(q.transcript)feedback.append(english('p',q.transcript));if(q.wordKey)feedback.append(node('p',q.wordEn+' – '+q.wordHu),listenButton('vocab',q.wordIndex,q.wordIndex,'▶ Kiejtés','Szó kiejtése',q.lessonId));actions.replaceChildren(button(round.index+1===total?'Eredmény':'Tovább',()=>{round.index++;round.attempts=0;show()},'primary'));actions.firstChild.focus({preventScroll:true})}
 if(gated){skipSound=button('Tovább pontozás nélkül',()=>done(false,true,true));content.insertBefore(skipSound,box)}
 if(q.options)q.options.forEach(s=>{const b=button(s,()=>{const correct=s===q.answer;if(!correct)b.disabled=true;done(correct)});b.disabled=!heard;box.append(b)});else{input=node('input');input.setAttribute('aria-labelledby','taskPrompt');input.lang='en';input.autocomplete='off';input.spellcheck=false;const check=()=>{if(!input.value.trim()){feedback.textContent='Először írj be egy választ.';input.focus();return}done([q.answer,...(q.alternatives||[])].some(s=>normalized(s)===normalized(input.value)))};input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!completed){e.preventDefault();check()}});box.append(input);if(level==='sni'&&q.hint)box.append(node('p',q.hint,'note'));if(level==='btmn'&&q.hint)detail('Kérek segítséget',box).append(node('p',q.hint));box.append(button('Ellenőrzés',check,'primary'))}}
@@ -182,9 +184,9 @@ function edisonRoute(){
  edisonGroups.slice(0,4).forEach(g=>rules.append(node('h4',g.title),node('p',g.help)));
  const read=detail('Thomas Edison – bővített olvasmány (8–10 perc)',p);read.open=true;
  const bulb=node('p','💡 Thomas Edison');bulb.style.fontSize='1.25rem';read.append(bulb);
- const speak=button('▶ Angol felolvasás',()=>{if(!('speechSynthesis' in window)){el('soundStatus').textContent='Ezen az eszközön nincs böngészős felolvasás; az eredeti rövid olvasmány hangja lent elérhető.';return;}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(edisonText.map(x=>x[0]).join(' '));u.lang='en-GB';u.rate=level==='sni'?.75:.9;u.onerror=()=>{el('soundStatus').textContent='A felolvasás nem érhető el ezen az eszközön.'};window.speechSynthesis.speak(u)});
- read.append(speak,button('■ Leállítás',()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel()}));
- edisonSentenceRows.flat().forEach(row=>readingUnit(read,row,{showPronunciation:false}));
+ const rows=edisonSentenceRows.flat();
+ read.append(teachingReadButton(rows.map(r=>r[0]),'▶ Angol felolvasás','Teljes Edison-olvasmány felolvasása'),speedSwitch());
+ rows.forEach(([en,hu,phon])=>teachingExample(read,en,hu,phon));
  const vocab=detail('Mini szótár (4–5 perc)',p);
  [['inventor','feltaláló'],['invention','találmány'],['curious','kíváncsi'],['experiment','kísérlet'],['scientist','tudós'],['light bulb','villanykörte'],['earn money','pénzt keres'],['improve','tökéletesít'],['work hard','keményen dolgozik'],['be born','megszületik']].forEach(([a,b])=>vocab.append(node('p',a+' – '+b)));
  const counts=level==='sni'?[3,3,2,3,2,3]:level==='btmn'?[4,4,3,4,3,4]:[5,5,4,5,3,6];
@@ -359,20 +361,25 @@ function playNeuralFile(path,mine,onend,rate=1){
  }
  open();
 }
-function speakTeachingText(en){
- const idx=neuralTeachingTexts.indexOf(en);stopAudio();
- if('speechSynthesis' in window)window.speechSynthesis.cancel();
- if(idx<0){el('soundStatus').textContent='Ehhez a mondathoz még nincs új hangfájl.';return;}
- const mine=token;
- playNeuralFile('teaching/'+idx+'.mp3',mine,()=>stopAudio(),slow?.78:1);
+function teachingReadButton(texts,caption,description){
+ const indices=texts.map(en=>neuralTeachingTexts.indexOf(en));
+ const b=button(caption,()=>{
+  const playing=b===activeAudio;stopAudio();if(playing)return;
+  if(indices.some(i=>i<0)){el('soundStatus').textContent='Ehhez a mondathoz még nincs angol hangfelvétel.';return;}
+  activeAudio=b;b.textContent='■ Leállítás';b.setAttribute('aria-label','Leállítás');
+  const mine=token,rate=slow?.78:1;let i=0;
+  function playSentence(){if(mine!==token)return;if(i===indices.length){stopAudio();return;}
+   playNeuralFile('teaching/'+indices[i++]+'.mp3',mine,playSentence,rate);
+  }
+  playSentence();
+ },'listen');
+ b.dataset.idle=caption;b.dataset.label=description;b.setAttribute('aria-label',description);b.title=description;
+ return b;
 }
 function teachingExample(parent,en,hu,phon=teachingPronunciation[en]){
  const row=node('div',undefined,'row teaching-example');
- row.append(english('p',en,'en'));inlineMeaning(row,en,hu);
- const cue=node('p','Kiejtés: '+phon,'phon');cue.style.cssText='font-size:1.04em;color:#195340;font-weight:600;line-height:1.5';
- const play=button('▶ Kiejtés meghallgatása',()=>{cue.hidden=false;speakTeachingText(en)});
- play.setAttribute('aria-label','Kiejtés meghallgatása: '+en);
- row.append(cue,play);parent.append(row);
+ readingUnit(row,[en,hu,phon]);
+ row.append(teachingReadButton([en],'▶ Kiejtés meghallgatása','Kiejtés meghallgatása: '+en));parent.append(row);
 }
 
 activate();
