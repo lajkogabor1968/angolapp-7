@@ -1018,6 +1018,849 @@ const lessons = [
 },
 
 {
+ "id": "2a",
+ "title": "2a · After-school club",
+ "theme": "Szabadidő · Present Progressive és Present Simple",
+ "reading": [
+  [
+   "On Fridays I usually go cycling.",
+   "Péntekenként általában biciklizni megyek.",
+   "On frájdéjz áj júzsöli góu szájkling."
+  ],
+  [
+   "Today I am trying table tennis at the youth club.",
+   "Ma az ifjúsági klubban kipróbálom az asztaliteniszt.",
+   "Tödéj áj em trájing téjböl tenis et dö júth kláb."
+  ],
+  [
+   "My friend Max is making a poster.",
+   "Max barátom plakátot készít.",
+   "Máj frend Meksz iz méjking ö pósztö."
+  ],
+  [
+   "Two girls are playing a video game.",
+   "Két lány videojátékkal játszik.",
+   "Tú görlz á pléjing ö vidió géjm."
+  ],
+  [
+   "The club opens at four every Friday.",
+   "A klub minden pénteken négykor nyit.",
+   "Dö kláb óupönz et fó evri frájdéj."
+  ]
+ ],
+ "short": [
+  [
+   "On Fridays I usually go cycling.",
+   "Péntekenként általában biciklizni megyek.",
+   "On frájdéjz áj júzsöli góu szájkling."
+  ],
+  [
+   "Today I am trying table tennis at the youth club.",
+   "Ma az ifjúsági klubban kipróbálom az asztaliteniszt.",
+   "Tödéj áj em trájing téjböl tenis et dö júth kláb."
+  ],
+  [
+   "My friend Max is making a poster.",
+   "Max barátom plakátot készít.",
+   "Máj frend Meksz iz méjking ö pósztö."
+  ]
+ ],
+ "vocab": [
+  [
+   "go cycling",
+   "biciklizni megy",
+   "góu szájkling"
+  ],
+  [
+   "play table tennis",
+   "asztaliteniszezik",
+   "pléj téjböl tenis"
+  ],
+  [
+   "do arts and crafts",
+   "kézműveskedik",
+   "dú átsz end kráftsz"
+  ],
+  [
+   "play video games",
+   "videojátékozik",
+   "pléj vidió géjmz"
+  ],
+  [
+   "go bowling",
+   "bowlingozni megy",
+   "góu bóling"
+  ],
+  [
+   "go to a concert",
+   "koncertre megy",
+   "góu tö ö konszöt"
+  ],
+  [
+   "do a jigsaw puzzle",
+   "kirakózik",
+   "dú ö dzsigszó pázöl"
+  ]
+ ],
+ "grammar": [
+  [
+   "Szokás vagy éppen most?",
+   "I usually go cycling. Today I am trying table tennis.",
+   "Általában biciklizni megyek. Ma az asztaliteniszt próbálom ki.",
+   "Usually: szokás → egyszerű jelen. Today itt egy mostani, átmeneti helyzet → am/is/are + ige-ing."
+  ],
+  [
+   "Kérdezz rá, mi történik!",
+   "What is Max making? He is making a poster.",
+   "Mit készít Max? Plakátot készít.",
+   "Kérdésben: What + is/are + alany + ige-ing? Tagadás: Max isn't making a film."
+  ]
+ ],
+ "models": [
+  [
+   "I usually go cycling. Today I am trying table tennis.",
+   "Általában biciklizni megyek. Ma az asztaliteniszt próbálom ki.",
+   "Áj júzsöli góu szájkling. Tödéj áj em trájing téjböl tenis."
+  ],
+  [
+   "What is Max making? He is making a poster.",
+   "Mit készít Max? Plakátot készít.",
+   "Vot iz Meksz méjking? Hí iz méjking ö pósztö."
+  ]
+ ],
+ "q": [
+  [
+   "Listen! They ___ table tennis.",
+   "are playing",
+   "play",
+   "plays"
+  ],
+  [
+   "I usually ___ cycling on Fridays.",
+   "go",
+   "am going",
+   "goes"
+  ],
+  [
+   "Max is ___ a poster.",
+   "making",
+   "make",
+   "makes"
+  ],
+  [
+   "What ___ they doing now?",
+   "are",
+   "do",
+   "is"
+  ],
+  [
+   "I ___ the answer. Can you help me?",
+   "don't know",
+   "am not knowing",
+   "doesn't know"
+  ]
+ ],
+ "readQs": [
+  [
+   "What do I usually do on Fridays?",
+   "I go cycling.",
+   "I go bowling.",
+   "I watch a film."
+  ],
+  [
+   "What is Max making?",
+   "A poster.",
+   "A cake.",
+   "A video game."
+  ],
+  [
+   "When does the club open?",
+   "At four.",
+   "At five.",
+   "At six."
+  ],
+  [
+   "What are two girls playing?",
+   "A video game.",
+   "Football.",
+   "Table tennis."
+  ]
+ ],
+ "listen": [
+  [
+   "Mia usually goes bowling on Fridays. Right now she is painting a picture.",
+   "Mit csinál Mia éppen most?",
+   "Képet fest.",
+   "Bowlingozik.",
+   "Kerékpározik."
+  ],
+  [
+   "Tom and Anna aren't watching videos. They are doing a jigsaw puzzle.",
+   "Mit csinálnak Tom és Anna?",
+   "Kirakóznak.",
+   "Videókat néznek.",
+   "Plakátot készítenek."
+  ]
+ ],
+ "writing": [
+  [
+   "Éppen plakátot készítünk.",
+   "We are making a poster.",
+   "We're making a poster."
+  ],
+  [
+   "Péntekenként általában biciklizem.",
+   "I usually go cycling on Fridays.",
+   "On Fridays I usually go cycling."
+  ]
+ ],
+ "talk": [
+  "Élő közvetítés",
+  "Egyikőtök elmutogat egy tevékenységet. A másik kitalálja, és mond egy angol mondatot.",
+  "Are you playing …? / Yes, I am. / No, I’m not."
+ ]
+},
+{
+ "id": "2b",
+ "title": "2b · What’s on?",
+ "theme": "Műsorfajták · like, enjoy, hate + -ing · páros felmérés",
+ "reading": [
+  [
+   "Nora and Ben are choosing a programme.",
+   "Nora és Ben műsort választanak.",
+   "Nórö end Ben á csúzing ö próugrem."
+  ],
+  [
+   "Nora enjoys watching wildlife documentaries.",
+   "Nora szívesen néz természetfilmeket.",
+   "Nórö indzsojz vocsing vájldlájf dokjumentöriz."
+  ],
+  [
+   "Ben likes game shows but he hates cartoons.",
+   "Ben szereti a vetélkedőket, de utálja a rajzfilmeket.",
+   "Ben lájksz géjm sóuz bát hí héjtsz kátúnz."
+  ],
+  [
+   "Their favourite game show is on at seven.",
+   "A kedvenc vetélkedőjük hétkor kezdődik.",
+   "Deö féjvörit géjm sóu iz on et szevön."
+  ],
+  [
+   "They check the weather forecast first.",
+   "Először megnézik az időjárás-jelentést.",
+   "Déj csek dö vedö fókászt förszt."
+  ]
+ ],
+ "short": [
+  [
+   "Nora and Ben are choosing a programme.",
+   "Nora és Ben műsort választanak.",
+   "Nórö end Ben á csúzing ö próugrem."
+  ],
+  [
+   "Nora enjoys watching wildlife documentaries.",
+   "Nora szívesen néz természetfilmeket.",
+   "Nórö indzsojz vocsing vájldlájf dokjumentöriz."
+  ],
+  [
+   "Ben likes game shows but he hates cartoons.",
+   "Ben szereti a vetélkedőket, de utálja a rajzfilmeket.",
+   "Ben lájksz géjm sóuz bát hí héjtsz kátúnz."
+  ]
+ ],
+ "vocab": [
+  [
+   "game show",
+   "vetélkedő",
+   "géjm sóu"
+  ],
+  [
+   "wildlife documentary",
+   "természetfilm",
+   "vájldlájf dokjumentöri"
+  ],
+  [
+   "weather forecast",
+   "időjárás-jelentés",
+   "vedö fókászt"
+  ],
+  [
+   "cartoon",
+   "rajzfilm",
+   "kátún"
+  ],
+  [
+   "news",
+   "hírek",
+   "njúz"
+  ],
+  [
+   "talent show",
+   "tehetségkutató műsor",
+   "telönt sóu"
+  ],
+  [
+   "sitcom",
+   "helyzetkomédia",
+   "szitkom"
+  ],
+  [
+   "talk show",
+   "beszélgetős műsor",
+   "tók sóu"
+  ],
+  [
+   "soap opera",
+   "szappanopera",
+   "szóup oprö"
+  ]
+ ],
+ "grammar": [
+  [
+   "Kedvelem vagy nem kedvelem?",
+   "I enjoy watching game shows. I hate watching cartoons.",
+   "Szívesen nézek vetélkedőket. Utálok rajzfilmeket nézni.",
+   "Enjoy + ige-ing. Like, love, hate után itt ugyanezt gyakoroljuk. Tárgyként egy főnév is állhat: I like game shows."
+  ],
+  [
+   "Mi megy és mikor?",
+   "What time is it on? It is on at seven.",
+   "Hánykor adják? Hétkor adják.",
+   "What's on? = Mi megy? What channel is it on? = Melyik csatornán adják? Pontos óránál at."
+  ]
+ ],
+ "models": [
+  [
+   "I enjoy watching game shows. I hate watching cartoons.",
+   "Szívesen nézek vetélkedőket. Utálok rajzfilmeket nézni.",
+   "Áj indzsoj vocsing géjm sóuz. Áj héjt vocsing kátúnz."
+  ],
+  [
+   "What time is it on? It is on at seven.",
+   "Hánykor adják? Hétkor adják.",
+   "Vot tájm iz it on? It iz on et szevön."
+  ]
+ ],
+ "q": [
+  [
+   "I enjoy ___ documentaries.",
+   "watching",
+   "watch",
+   "watches"
+  ],
+  [
+   "Mia ___ talent shows. They are her favourite.",
+   "likes",
+   "hates",
+   "can't stand"
+  ],
+  [
+   "The programme is on ___ seven.",
+   "at",
+   "in",
+   "on"
+  ],
+  [
+   "What ___ is it on? Channel 3.",
+   "channel",
+   "time",
+   "day"
+  ],
+  [
+   "I dislike ___ the news.",
+   "watching",
+   "watch",
+   "watches"
+  ]
+ ],
+ "readQs": [
+  [
+   "What does Nora enjoy?",
+   "Wildlife documentaries.",
+   "Cartoons.",
+   "Game shows."
+  ],
+  [
+   "What does Ben hate?",
+   "Cartoons.",
+   "Game shows.",
+   "The news."
+  ],
+  [
+   "What time is the game show on?",
+   "At seven.",
+   "At six.",
+   "At nine."
+  ],
+  [
+   "What do they check first?",
+   "The weather forecast.",
+   "The news.",
+   "A talk show."
+  ]
+ ],
+ "listen": [
+  [
+   "I watch cartoons after school, but my favourite show is a talent show.",
+   "Melyik a beszélő kedvence?",
+   "A tehetségkutató.",
+   "A rajzfilm.",
+   "A vetélkedő."
+  ],
+  [
+   "Our favourite sitcom is on Channel Four at half past six.",
+   "Hánykor adják a helyzetkomédiát?",
+   "Fél hétkor.",
+   "Hatkor.",
+   "Fél hatkor."
+  ]
+ ],
+ "writing": [
+  [
+   "Szeretek rajzfilmeket nézni.",
+   "I like watching cartoons.",
+   "I like to watch cartoons."
+  ],
+  [
+   "Hánykor adják?",
+   "What time is it on?"
+  ]
+ ],
+ "talk": [
+  "Műsorajánló",
+  "Kérdezd a párodat egy kedvelt és egy nem kedvelt műsorról. Mutasd be egy mondatban a választ!",
+  "What do you enjoy watching? / My partner enjoys watching …"
+ ]
+},
+{
+ "id": "2c",
+ "title": "2c · Usually or right now?",
+ "theme": "Napló · szokás és pillanatnyi cselekvés · állapotigék",
+ "reading": [
+  [
+   "I usually meet my friends in the park on Saturdays.",
+   "Szombatonként általában a parkban találkozom a barátaimmal.",
+   "Áj júzsöli mít máj frendz in dö pák on szetödéjz."
+  ],
+  [
+   "Today it is raining, so I am staying at home.",
+   "Ma esik, ezért otthon maradok.",
+   "Tödéj it iz réjning, szóu áj em sztéjing et hóum."
+  ],
+  [
+   "My brother is reading a comic right now.",
+   "A bátyám éppen képregényt olvas.",
+   "Máj brádö iz ríding ö komik rájt náu."
+  ],
+  [
+   "I am writing in my diary.",
+   "A naplómba írok.",
+   "Áj em rájting in máj dájöri."
+  ],
+  [
+   "We both love board games.",
+   "Mindketten szeretjük a társasjátékokat.",
+   "Ví bóuth láv bód géjmz."
+  ],
+  [
+   "On Sundays we often visit our grandparents.",
+   "Vasárnaponként gyakran meglátogatjuk a nagyszüleinket.",
+   "On szándéjz ví ofön vizit áuö grendpeöröntsz."
+  ]
+ ],
+ "short": [
+  [
+   "I usually meet my friends in the park on Saturdays.",
+   "Szombatonként általában a parkban találkozom a barátaimmal.",
+   "Áj júzsöli mít máj frendz in dö pák on szetödéjz."
+  ],
+  [
+   "Today it is raining, so I am staying at home.",
+   "Ma esik, ezért otthon maradok.",
+   "Tödéj it iz réjning, szóu áj em sztéjing et hóum."
+  ],
+  [
+   "My brother is reading a comic right now.",
+   "A bátyám éppen képregényt olvas.",
+   "Máj brádö iz ríding ö komik rájt náu."
+  ]
+ ],
+ "vocab": [
+  [
+   "diary",
+   "napló",
+   "dájöri"
+  ],
+  [
+   "go for a walk",
+   "sétálni megy",
+   "góu för ö vók"
+  ],
+  [
+   "farm",
+   "gazdaság",
+   "fám"
+  ],
+  [
+   "go online",
+   "felmegy az internetre",
+   "góu onlájn"
+  ],
+  [
+   "board game",
+   "társasjáték",
+   "bód géjm"
+  ],
+  [
+   "right now",
+   "éppen most",
+   "rájt náu"
+  ],
+  [
+   "stay at home",
+   "otthon marad",
+   "sztéj et hóum"
+  ],
+  [
+   "visit",
+   "meglátogat",
+   "vizit"
+  ]
+ ],
+ "grammar": [
+  [
+   "Az időjel segít",
+   "I usually read comics, but now I am writing.",
+   "Általában képregényeket olvasok, de most írok.",
+   "Usually → szokás. Now → amit éppen végzek, ezért am + writing."
+  ],
+  [
+   "Állapotigék: love, know, understand",
+   "I like this game, but I do not understand the rules.",
+   "Szeretem ezt a játékot, de nem értem a szabályokat.",
+   "A like, know, understand állapotot fejez ki. Itt egyszerű jelenben állnak, még ha most igazak is."
+  ]
+ ],
+ "models": [
+  [
+   "I usually read comics, but now I am writing.",
+   "Általában képregényeket olvasok, de most írok.",
+   "Áj júzsöli ríd komiksz, bát náu áj em rájting."
+  ],
+  [
+   "I like this game, but I do not understand the rules.",
+   "Szeretem ezt a játékot, de nem értem a szabályokat.",
+   "Áj lájk disz géjm, bát áj dú not ándösztend dö rúlz."
+  ]
+ ],
+ "q": [
+  [
+   "I usually ___ my friends on Saturday.",
+   "meet",
+   "am meeting",
+   "meets"
+  ],
+  [
+   "Right now my brother ___ a comic.",
+   "is reading",
+   "reads",
+   "read"
+  ],
+  [
+   "I ___ the rules. Can you explain them?",
+   "don't understand",
+   "am not understanding",
+   "does not understand"
+  ],
+  [
+   "Today we ___ at home because the bus isn't running.",
+   "are staying",
+   "stays",
+   "staying"
+  ],
+  [
+   "Choose the sentence about a habit.",
+   "We often visit our grandparents.",
+   "We are visiting them now.",
+   "My brother is reading right now."
+  ]
+ ],
+ "readQs": [
+  [
+   "Where do I usually meet my friends?",
+   "In the park.",
+   "At school.",
+   "At home."
+  ],
+  [
+   "Why am I staying at home today?",
+   "It is raining.",
+   "I am ill.",
+   "The park is closed."
+  ],
+  [
+   "What is my brother reading?",
+   "A comic.",
+   "A diary.",
+   "A letter."
+  ],
+  [
+   "When do we often visit our grandparents?",
+   "On Sundays.",
+   "On Mondays.",
+   "On Fridays."
+  ]
+ ],
+ "listen": [
+  [
+   "I usually listen to music after school, but at the moment I am doing my homework.",
+   "Mit csinál most a beszélő?",
+   "Házi feladatot készít.",
+   "Zenét hallgat.",
+   "A parkban sétál."
+  ],
+  [
+   "I love board games. Right now my sister and I are playing chess.",
+   "Mivel játszanak most?",
+   "Sakkoznak.",
+   "Kártyáznak.",
+   "Számítógépen játszanak."
+  ]
+ ],
+ "writing": [
+  [
+   "Most írok a naplómba.",
+   "I am writing in my diary now.",
+   "I'm writing in my diary now.",
+   "Now I am writing in my diary."
+  ],
+  [
+   "Szeretem a társasjátékokat.",
+   "I like board games.",
+   "I love board games."
+  ]
+ ],
+ "talk": [
+  "Szokás vagy ma másképp?",
+  "Mondj egy szokást, azután mondd el, mit csinálsz ma vagy éppen most helyette!",
+  "I usually …, but today I am …"
+ ]
+},
+{
+ "id": "2d",
+ "title": "2d · Meet my friend",
+ "theme": "Külső, személyiség, érdeklődés · három hasonló kérdés",
+ "reading": [
+  [
+   "This is Zara, my friend from the art club.",
+   "Ő Zara, a barátom a rajzszakkörről.",
+   "Disz iz Zárö, máj frend from di át kláb."
+  ],
+  [
+   "She has got curly dark hair and brown eyes.",
+   "Göndör, sötét haja és barna szeme van.",
+   "Sí hez got körli dák heö end bráun ájz."
+  ],
+  [
+   "She is friendly and funny, but sometimes shy.",
+   "Barátságos és vicces, de néha félénk.",
+   "Sí iz frendli end fáni, bát számtájmz sáj."
+  ],
+  [
+   "We love drawing comics together.",
+   "Szeretünk együtt képregényeket rajzolni.",
+   "Ví láv dróing komiksz tögedö."
+  ],
+  [
+   "These days we are making a comic for the school magazine.",
+   "Mostanában képregényt készítünk az iskolaújságba.",
+   "Díz déjz ví á méjking ö komik fö dö szkúl megözín."
+  ]
+ ],
+ "short": [
+  [
+   "This is Zara, my friend from the art club.",
+   "Ő Zara, a barátom a rajzszakkörről.",
+   "Disz iz Zárö, máj frend from di át kláb."
+  ],
+  [
+   "She has got curly dark hair and brown eyes.",
+   "Göndör, sötét haja és barna szeme van.",
+   "Sí hez got körli dák heö end bráun ájz."
+  ],
+  [
+   "She is friendly and funny, but sometimes shy.",
+   "Barátságos és vicces, de néha félénk.",
+   "Sí iz frendli end fáni, bát számtájmz sáj."
+  ]
+ ],
+ "vocab": [
+  [
+   "curly hair",
+   "göndör haj",
+   "körli heö"
+  ],
+  [
+   "straight hair",
+   "egyenes haj",
+   "sztréjt heö"
+  ],
+  [
+   "wavy hair",
+   "hullámos haj",
+   "véjvi heö"
+  ],
+  [
+   "friendly",
+   "barátságos",
+   "frendli"
+  ],
+  [
+   "shy",
+   "félénk",
+   "sáj"
+  ],
+  [
+   "outgoing",
+   "közvetlen, társaságkedvelő",
+   "áutgóuing"
+  ],
+  [
+   "polite",
+   "udvarias",
+   "pölájt"
+  ],
+  [
+   "tidy",
+   "rendes",
+   "tájdi"
+  ],
+  [
+   "funny",
+   "vicces",
+   "fáni"
+  ]
+ ],
+ "grammar": [
+  [
+   "Külső, személyiség vagy hobbi?",
+   "What does she look like? What is she like? What does she like doing?",
+   "Hogy néz ki? Milyen ember? Mit szeret csinálni?",
+   "Look like → külső; be like → személyiség; like doing → kedvelt tevékenység."
+  ],
+  [
+   "Melléknév helye",
+   "She is friendly. She has got curly hair.",
+   "Barátságos. Göndör haja van.",
+   "A be után: is friendly. Főnév előtt: curly hair. Egy egyszerű kijelentés: alany + ige + tárgy."
+  ]
+ ],
+ "models": [
+  [
+   "What does she look like? What is she like? What does she like doing?",
+   "Hogy néz ki? Milyen ember? Mit szeret csinálni?",
+   "Vot dáz sí luk lájk? Vot iz sí lájk? Vot dáz sí lájk dúing?"
+  ],
+  [
+   "She is friendly. She has got curly hair.",
+   "Barátságos. Göndör haja van.",
+   "Sí iz frendli. Sí hez got körli heö."
+  ]
+ ],
+ "q": [
+  [
+   "She has got ___ hair.",
+   "curly",
+   "friendly",
+   "shy"
+  ],
+  [
+   "Match the question: “She is funny.”",
+   "What is she like?",
+   "What does she look like?",
+   "What does she like doing?"
+  ],
+  [
+   "Match the question: “She likes drawing.”",
+   "What does she like doing?",
+   "What is she like?",
+   "What does she look like?"
+  ],
+  [
+   "Choose the usual word order.",
+   "She has got dark hair.",
+   "She has got hair dark.",
+   "She got dark has hair."
+  ],
+  [
+   "My friend is ___. She always says please and thank you.",
+   "polite",
+   "curly",
+   "straight"
+  ]
+ ],
+ "readQs": [
+  [
+   "Where do I know Zara from?",
+   "The art club.",
+   "The tennis club.",
+   "The library."
+  ],
+  [
+   "What is her hair like?",
+   "Curly and dark.",
+   "Straight and fair.",
+   "Wavy and fair."
+  ],
+  [
+   "What do we love doing together?",
+   "Drawing comics.",
+   "Playing chess.",
+   "Making cakes."
+  ],
+  [
+   "What are we making these days?",
+   "A comic.",
+   "A film.",
+   "A cake."
+  ]
+ ],
+ "listen": [
+  [
+   "Alex has got short fair hair. He is shy, but very friendly.",
+   "Milyen a személyisége?",
+   "Félénk, de barátságos.",
+   "Rövid, világos hajú.",
+   "Rendetlen és udvariatlan."
+  ],
+  [
+   "Millie usually draws animals. These days she is making a poster for the art club.",
+   "Min dolgozik mostanában?",
+   "Egy plakáton.",
+   "Egy állatos képregényen.",
+   "Egy filmen."
+  ]
+ ],
+ "writing": [
+  [
+   "Barátságos. (lány)",
+   "She is friendly.",
+   "She's friendly."
+  ],
+  [
+   "Göndör haja van. (lány)",
+   "She has got curly hair.",
+   "She's got curly hair.",
+   "She has curly hair."
+  ]
+ ],
+ "talk": [
+  "Titkos portré",
+  "Mutass be egy kitalált szereplőt két rövid bekezdésben: előbb külső, majd személyiség, hobbi és egy mostani tevékenység. Ne használj valódi osztálytársi adatot!",
+  "This is … / He or she has got … / He or she is … / These days …"
+ ]
+},
+{
 id:'3a',title:'3a · Life events',theme:'Életünk eseményei · Past Simple',
 reading:[
 ['Henry remembers losing his first tooth when he was six.','Henry emlékszik arra, hogy hatévesen elvesztette az első tejfogát.','Henri rimembörz lúzing hiz förszt túth ven hí voz sziksz.'],

@@ -1,5 +1,296 @@
 const workbook = {
 
+ "2a": [
+  {
+   "id": "M2A1",
+   "title": "Szabadidős szókapcsolatok",
+   "help": "A go, play és do nem ugyanazokkal a szavakkal állnak.",
+   "items": [
+    {
+     "prompt": "We ___ table tennis on Tuesdays.",
+     "answer": "play",
+     "wrong": [
+      "do",
+      "go"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "They ___ bowling at the weekend.",
+     "answer": "go",
+     "wrong": [
+      "play",
+      "do"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "I like to ___ arts and crafts.",
+     "answer": "do",
+     "wrong": [
+      "go",
+      "play"
+     ],
+     "alternatives": []
+    }
+   ]
+  },
+  {
+   "id": "M2A2",
+   "title": "Most vagy rendszeresen?",
+   "help": "Ha éppen most történik: am/is/are és -ing. Szokásnál egyszerű jelen.",
+   "items": [
+    {
+     "prompt": "Look! Leo ___ a poster.",
+     "answer": "is making",
+     "wrong": [
+      "makes",
+      "make"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Every Thursday, I ___ a jigsaw puzzle with Dad.",
+     "answer": "do",
+     "wrong": [
+      "am doing",
+      "does"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd le: Mit csinálsz éppen most?",
+     "answer": "What are you doing right now?",
+     "wrong": [
+      "What do you doing right now?",
+      "What are you do right now?"
+     ],
+     "alternatives": [
+      "What are you doing now?"
+     ]
+    }
+   ]
+  }
+ ],
+ "2b": [
+  {
+   "id": "M2B1",
+   "title": "Melyik műsor?",
+   "help": "Találd ki a műfajt a műsor rövid leírásából!",
+   "items": [
+    {
+     "prompt": "It tells us if it will rain tomorrow.",
+     "answer": "weather forecast",
+     "wrong": [
+      "talent show",
+      "cartoon"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "People sing and the judges choose a winner.",
+     "answer": "talent show",
+     "wrong": [
+      "news",
+      "sitcom"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "It shows animals in the wild.",
+     "answer": "wildlife documentary",
+     "wrong": [
+      "talk show",
+      "game show"
+     ],
+     "alternatives": []
+    }
+   ]
+  },
+  {
+   "id": "M2B2",
+   "title": "Kedvencek és műsoridő",
+   "help": "Enjoy és can’t stand után itt -ing alakot használunk.",
+   "items": [
+    {
+     "prompt": "We enjoy ___ game shows.",
+     "answer": "watching",
+     "wrong": [
+      "watch",
+      "watches"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Ben can't stand ___ soap operas.",
+     "answer": "watching",
+     "wrong": [
+      "watch",
+      "watches"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd le: Melyik csatornán adják?",
+     "answer": "What channel is it on?",
+     "wrong": [
+      "What time is it on?",
+      "What day is it on?"
+     ],
+     "alternatives": [
+      "Which channel is it on?"
+     ]
+    }
+   ]
+  }
+ ],
+ "2c": [
+  {
+   "id": "M2C1",
+   "title": "Kétféle jelen idő",
+   "help": "A now és the moment gyakran a folyamatot jelzi. A never és usually szokást jelez.",
+   "items": [
+    {
+     "prompt": "I usually ___ in the park.",
+     "answer": "read",
+     "wrong": [
+      "am reading",
+      "reads"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "At the moment I ___ a message.",
+     "answer": "am writing",
+     "wrong": [
+      "write",
+      "writes"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "My brother ___ the answer. Ask him.",
+     "answer": "knows",
+     "wrong": [
+      "is knowing",
+      "know"
+     ],
+     "alternatives": []
+    }
+   ]
+  },
+  {
+   "id": "M2C2",
+   "title": "Naplópróba",
+   "help": "Egészítsd ki vagy fordítsd le a helyzethez illő mondatot.",
+   "items": [
+    {
+     "prompt": "We go for a ___ on Sundays.",
+     "answer": "walk",
+     "wrong": [
+      "diary",
+      "farm"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd le: Most otthon maradunk.",
+     "answer": "We are staying at home now.",
+     "wrong": [
+      "We is staying at home now.",
+      "We staying at home now."
+     ],
+     "alternatives": [
+      "We're staying at home now."
+     ]
+    },
+    {
+     "prompt": "Írd le: Gyakran meglátogatom a nagyszüleimet.",
+     "answer": "I often visit my grandparents.",
+     "wrong": [
+      "I often am visiting my grandparents.",
+      "I often visits my grandparents."
+     ],
+     "alternatives": []
+    }
+   ]
+  }
+ ],
+ "2d": [
+  {
+   "id": "M2D1",
+   "title": "Külső, személyiség és hobbi",
+   "help": "Párosítsd a választ azzal, amire a kérdés rákérdez!",
+   "items": [
+    {
+     "prompt": "She has got ___ hair.",
+     "answer": "wavy",
+     "wrong": [
+      "tidy",
+      "shy"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "What is he like?",
+     "answer": "He is polite.",
+     "wrong": [
+      "He has got brown eyes.",
+      "He likes cooking."
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "What does she like doing?",
+     "answer": "She likes reading.",
+     "wrong": [
+      "She is friendly.",
+      "She has got curly hair."
+     ],
+     "alternatives": []
+    }
+   ]
+  },
+  {
+   "id": "M2D2",
+   "title": "Portré szórenddel",
+   "help": "Figyelj: a melléknév a főnév elé kerül, de a be után áll.",
+   "items": [
+    {
+     "prompt": "Rakd sorrendbe: has / curly hair / Zara / got",
+     "answer": "Zara has got curly hair.",
+     "wrong": [
+      "Zara got curly hair has.",
+      "Curly hair has got Zara."
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Rakd sorrendbe: is / my friend / shy",
+     "answer": "My friend is shy.",
+     "wrong": [
+      "My friend shy is.",
+      "My is shy friend."
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd le: Mostanában plakátot készít. (lány)",
+     "answer": "She is making a poster these days.",
+     "wrong": [
+      "She is make a poster these days.",
+      "She making a poster these days."
+     ],
+     "alternatives": [
+      "She's making a poster these days.",
+      "These days she is making a poster."
+     ]
+    }
+   ]
+  }
+ ],
+
+
  "1a": [
   {
    "id": "M1A1",
