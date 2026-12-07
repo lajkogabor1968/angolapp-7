@@ -14,7 +14,7 @@ const app=fs.readFileSync('app.js','utf8');
 const lessonsSrc=fs.readFileSync('lessons.js','utf8');
 const testSrc=fs.readFileSync('test-data.js','utf8');
 const start=app.indexOf('const teachingPronunciation=');
-const end=app.indexOf('function speakTeachingText',start);
+const end=app.indexOf('function playNeuralFile',start);
 if(start<0||end<0)throw Error('Missing teaching data');
 const {lessons,teachingPronunciation,edisonSentenceRows}=new Function(lessonsSrc+'\n'+app.slice(start,end)+'\nreturn {lessons,teachingPronunciation,edisonSentenceRows}')();
 const tasks={};
