@@ -2097,6 +2097,96 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
         "Chess"
       ],
       "fact": "A szegedi paprika fontos szerepet játszott C-vitamin-kutatásában."
+    },
+    {
+      "name": "Ignaz Semmelweis",
+      "hu": "Semmelweis Ignác",
+      "icon": "🧼",
+      "field": "Medicine · Orvoslás",
+      "rows": [
+        [
+          "He was a Hungarian doctor.",
+          "Magyar orvos volt.",
+          "hí voz ö hangériön doktö."
+        ],
+        [
+          "He showed that clean hands could save lives.",
+          "Megmutatta, hogy a tiszta kéz életet menthet.",
+          "hí sóud det klín hendz kud széjv lájvz."
+        ],
+        [
+          "He worked in a hospital in Vienna.",
+          "Egy bécsi kórházban dolgozott.",
+          "hí vörkt in ö hoszpitöl in viénö."
+        ]
+      ],
+      "q": [
+        "Where did he work? – Hol dolgozott?",
+        "In a hospital in Vienna",
+        "In a school in Budapest",
+        "In a library in London"
+      ],
+      "fact": "1847-ben egy bécsi kórházban kézfertőtlenítést vezetett be. Ezután sokkal kevesebb édesanya halt meg gyermekágyi lázban."
+    },
+    {
+      "name": "Imre Kertész",
+      "hu": "Kertész Imre",
+      "icon": "📚",
+      "field": "Literature · Irodalom",
+      "rows": [
+        [
+          "He was a Hungarian writer.",
+          "Magyar író volt.",
+          "hí voz ö hangériön rájtö."
+        ],
+        [
+          "He wrote a novel called Fatelessness.",
+          "Regényt írt Sorstalanság címmel.",
+          "hí róut ö novöl kóld féjtlisznösz."
+        ],
+        [
+          "He won the Nobel Prize in Literature in 2002.",
+          "2002-ben irodalmi Nobel-díjat kapott.",
+          "hí van dö nóubel prájz in litricsö in tú tháuzönd önd tú."
+        ]
+      ],
+      "q": [
+        "What did he write? – Mit írt?",
+        "Fatelessness",
+        "Satantango",
+        "A football report"
+      ],
+      "fact": "A Sorstalanság egy zsidó kamasz történetén keresztül mutatja be a holokausztot."
+    },
+    {
+      "name": "László Krasznahorkai",
+      "hu": "Krasznahorkai László",
+      "icon": "✍️",
+      "field": "Literature · Irodalom",
+      "rows": [
+        [
+          "He is a Hungarian writer.",
+          "Magyar író.",
+          "hí iz ö hangériön rájtö."
+        ],
+        [
+          "He wrote a novel called Satantango.",
+          "Regényt írt Sátántangó címmel.",
+          "hí róut ö novöl kóld széjtön-tengóu."
+        ],
+        [
+          "He won the Nobel Prize in Literature in 2025.",
+          "2025-ben irodalmi Nobel-díjat kapott.",
+          "hí van dö nóubel prájz in litricsö in tventi tventi fájv."
+        ]
+      ],
+      "q": [
+        "When did he win the Nobel Prize? – Mikor kapott Nobel-díjat?",
+        "In 2025",
+        "In 2023",
+        "In 2002"
+      ],
+      "fact": "A Sátántangó című regényéből Tarr Béla filmet rendezett."
     }
   ],
   "reading": [
@@ -2189,6 +2279,51 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "He won a Nobel Prize in 1937.",
       "1937-ben Nobel-díjat nyert.",
       "hí van ö nóubel prájz in nájntín thörti szevön."
+    ],
+    [
+      "He was a Hungarian doctor.",
+      "Magyar orvos volt.",
+      "hí voz ö hangériön doktö."
+    ],
+    [
+      "He showed that clean hands could save lives.",
+      "Megmutatta, hogy a tiszta kéz életet menthet.",
+      "hí sóud det klín hendz kud széjv lájvz."
+    ],
+    [
+      "He worked in a hospital in Vienna.",
+      "Egy bécsi kórházban dolgozott.",
+      "hí vörkt in ö hoszpitöl in viénö."
+    ],
+    [
+      "He was a Hungarian writer.",
+      "Magyar író volt.",
+      "hí voz ö hangériön rájtö."
+    ],
+    [
+      "He wrote a novel called Fatelessness.",
+      "Regényt írt Sorstalanság címmel.",
+      "hí róut ö novöl kóld féjtlisznösz."
+    ],
+    [
+      "He won the Nobel Prize in Literature in 2002.",
+      "2002-ben irodalmi Nobel-díjat kapott.",
+      "hí van dö nóubel prájz in litricsö in tú tháuzönd önd tú."
+    ],
+    [
+      "He is a Hungarian writer.",
+      "Magyar író.",
+      "hí iz ö hangériön rájtö."
+    ],
+    [
+      "He wrote a novel called Satantango.",
+      "Regényt írt Sátántangó címmel.",
+      "hí róut ö novöl kóld széjtön-tengóu."
+    ],
+    [
+      "He won the Nobel Prize in Literature in 2025.",
+      "2025-ben irodalmi Nobel-díjat kapott.",
+      "hí van dö nóubel prájz in litricsö in tventi tventi fájv."
     ]
   ],
   "short": [
@@ -2221,6 +2356,21 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "He studied vitamin C.",
       "A C-vitamint kutatta.",
       "hí sztadid vitömin szí."
+    ],
+    [
+      "He showed that clean hands could save lives.",
+      "Megmutatta, hogy a tiszta kéz életet menthet.",
+      "hí sóud det klín hendz kud széjv lájvz."
+    ],
+    [
+      "He wrote a novel called Fatelessness.",
+      "Regényt írt Sorstalanság címmel.",
+      "hí róut ö novöl kóld féjtlisznösz."
+    ],
+    [
+      "He wrote a novel called Satantango.",
+      "Regényt írt Sátántangó címmel.",
+      "hí róut ö novöl kóld széjtön-tengóu."
     ]
   ],
   "vocab": [
@@ -2323,6 +2473,31 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "every day",
       "mindennap",
       "evri déj"
+    ],
+    [
+      "doctor",
+      "orvos",
+      "doktö"
+    ],
+    [
+      "clean hands",
+      "tiszta kéz",
+      "klín hendz"
+    ],
+    [
+      "writer",
+      "író",
+      "rájtö"
+    ],
+    [
+      "novel",
+      "regény",
+      "novöl"
+    ],
+    [
+      "literature",
+      "irodalom",
+      "litricsö"
     ]
   ],
   "grammar": [
@@ -2431,6 +2606,24 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "Vitamin C",
       "Football",
       "Chess"
+    ],
+    [
+      "Where did he work? – Hol dolgozott?",
+      "In a hospital in Vienna",
+      "In a school in Budapest",
+      "In a library in London"
+    ],
+    [
+      "What did he write? – Mit írt?",
+      "Fatelessness",
+      "Satantango",
+      "A football report"
+    ],
+    [
+      "When did he win the Nobel Prize? – Mikor kapott Nobel-díjat?",
+      "In 2025",
+      "In 2023",
+      "In 2002"
     ]
   ],
   "listen": [
@@ -2475,6 +2668,27 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "A C-vitamint.",
       "A sakkot.",
       "A futballt."
+    ],
+    [
+      "He worked in a hospital in Vienna.",
+      "Melyik városban dolgozott Semmelweis?",
+      "Bécsben.",
+      "Budapesten.",
+      "Londonban."
+    ],
+    [
+      "He wrote a novel called Fatelessness.",
+      "Melyik könyvet írta Kertész Imre?",
+      "Sorstalanság.",
+      "Sátántangó.",
+      "Pál utcai fiúk."
+    ],
+    [
+      "He won the Nobel Prize in Literature in 2025.",
+      "Melyik évben kapott Krasznahorkai László Nobel-díjat?",
+      "2025-ben.",
+      "2002-ben.",
+      "2023-ban."
     ]
   ],
   "writing": [
@@ -2522,8 +2736,20 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
     ],
     [
-      "Szent-Györgyi – Nobel-díj",
-      "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/all/"
+      "Szent-Györgyi Albert – Nobel-díj",
+      "https://www.nobelprize.org/prizes/medicine/1937/szent-gyorgyi/facts/"
+    ],
+    [
+      "Semmelweis Ignác – Semmelweis Egyetem",
+      "https://semmelweis.hu/english/about-semmelweis-university/semmelweis200/"
+    ],
+    [
+      "Kertész Imre – Nobel-díj",
+      "https://www.nobelprize.org/prizes/literature/2002/kertesz/facts/"
+    ],
+    [
+      "Krasznahorkai László – Nobel-díj",
+      "https://www.nobelprize.org/prizes/literature/2025/krasznahorkai/facts/"
     ]
   ]
 }
