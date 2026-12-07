@@ -2187,6 +2187,71 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
         "In 2002"
       ],
       "fact": "A Sátántangó című regényéből Tarr Béla filmet rendezett."
+    },
+    {
+      "name": "Béla Bartók",
+      "hu": "Bartók Béla",
+      "icon": "🎹",
+      "field": "Music · Zene",
+      "rows": [
+        [
+          "He was a Hungarian composer.",
+          "Magyar zeneszerző volt.",
+          "hí voz ö hangériön kömpóuzö."
+        ],
+        [
+          "He collected folk songs in villages.",
+          "Falvakban gyűjtött népdalokat.",
+          "hí kölektid fóuk szongz in vilidzsiz."
+        ],
+        [
+          "He used folk tunes in his music.",
+          "Népi dallamokat használt a zenéjében.",
+          "hí júzd fóuk tjúnz in hiz mjúzik."
+        ]
+      ],
+      "q": [
+        "What did he collect? – Mit gyűjtött?",
+        "Folk songs",
+        "Old computers",
+        "Football cards"
+      ],
+      "fact": "A népi énekeseket néha fonográffal, a hangrögzítés korai eszközével vették fel.",
+      "bonus": [
+        "🎵 Elindultam szép hazámbul (1906) · archív felvétel",
+        "https://bartok-nepzene.zti.hu/hu/browse/record/BB042-L002-01/",
+        "Hallgass bele! Meg tudod mondani, hogy énekhangot vagy zongorát hallasz? A link új lapon nyílik."
+      ]
+    },
+    {
+      "name": "John von Neumann",
+      "hu": "Neumann János",
+      "icon": "💻",
+      "field": "Mathematics and computers · Matematika és számítógépek",
+      "rows": [
+        [
+          "He was a Hungarian mathematician.",
+          "Magyar matematikus volt.",
+          "hí voz ö hangériön methömötisön."
+        ],
+        [
+          "He helped design early computers.",
+          "Segített megtervezni a korai számítógépeket.",
+          "hí helpt dizájn örli kömpjútöz."
+        ],
+        [
+          "He was born in Budapest in 1903.",
+          "1903-ban született Budapesten.",
+          "hí voz bórn in búdöpeszt in nájntín óu thrí."
+        ]
+      ],
+      "q": [
+        "What did he help design? – Minek a megtervezésében segített?",
+        "Early computers",
+        "Musical instruments",
+        "Football boots"
+      ],
+      "fact": "Az egyik fontos elképzelés: a gép az adatokat és az utasításokat is a memóriájában tárolja."
     }
   ],
   "reading": [
@@ -2324,6 +2389,36 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "He won the Nobel Prize in Literature in 2025.",
       "2025-ben irodalmi Nobel-díjat kapott.",
       "hí van dö nóubel prájz in litricsö in tventi tventi fájv."
+    ],
+    [
+      "He was a Hungarian composer.",
+      "Magyar zeneszerző volt.",
+      "hí voz ö hangériön kömpóuzö."
+    ],
+    [
+      "He collected folk songs in villages.",
+      "Falvakban gyűjtött népdalokat.",
+      "hí kölektid fóuk szongz in vilidzsiz."
+    ],
+    [
+      "He used folk tunes in his music.",
+      "Népi dallamokat használt a zenéjében.",
+      "hí júzd fóuk tjúnz in hiz mjúzik."
+    ],
+    [
+      "He was a Hungarian mathematician.",
+      "Magyar matematikus volt.",
+      "hí voz ö hangériön methömötisön."
+    ],
+    [
+      "He helped design early computers.",
+      "Segített megtervezni a korai számítógépeket.",
+      "hí helpt dizájn örli kömpjútöz."
+    ],
+    [
+      "He was born in Budapest in 1903.",
+      "1903-ban született Budapesten.",
+      "hí voz bórn in búdöpeszt in nájntín óu thrí."
     ]
   ],
   "short": [
@@ -2371,6 +2466,16 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "He wrote a novel called Satantango.",
       "Regényt írt Sátántangó címmel.",
       "hí róut ö novöl kóld széjtön-tengóu."
+    ],
+    [
+      "He collected folk songs in villages.",
+      "Falvakban gyűjtött népdalokat.",
+      "hí kölektid fóuk szongz in vilidzsiz."
+    ],
+    [
+      "He helped design early computers.",
+      "Segített megtervezni a korai számítógépeket.",
+      "hí helpt dizájn örli kömpjútöz."
     ]
   ],
   "vocab": [
@@ -2498,6 +2603,26 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "literature",
       "irodalom",
       "litricsö"
+    ],
+    [
+      "composer",
+      "zeneszerző",
+      "kömpóuzö"
+    ],
+    [
+      "folk song",
+      "népdal",
+      "fóuk szong"
+    ],
+    [
+      "mathematician",
+      "matematikus",
+      "methömötisön"
+    ],
+    [
+      "computer",
+      "számítógép",
+      "kömpjútö"
     ]
   ],
   "grammar": [
@@ -2624,6 +2749,18 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "In 2025",
       "In 2023",
       "In 2002"
+    ],
+    [
+      "What did he collect? – Mit gyűjtött?",
+      "Folk songs",
+      "Old computers",
+      "Football cards"
+    ],
+    [
+      "What did he help design? – Minek a megtervezésében segített?",
+      "Early computers",
+      "Musical instruments",
+      "Football boots"
     ]
   ],
   "listen": [
@@ -2689,6 +2826,20 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
       "2025-ben.",
       "2002-ben.",
       "2023-ban."
+    ],
+    [
+      "He collected folk songs in villages.",
+      "Mit gyűjtött Bartók a falvakban?",
+      "Népdalokat.",
+      "Régi könyveket.",
+      "Zongorákat."
+    ],
+    [
+      "He was born in Budapest in 1903.",
+      "Hol született Neumann János?",
+      "Budapesten.",
+      "Bécsben.",
+      "Londonban."
     ]
   ],
   "writing": [
@@ -2750,6 +2901,18 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
     [
       "Krasznahorkai László – Nobel-díj",
       "https://www.nobelprize.org/prizes/literature/2025/krasznahorkai/facts/"
+    ],
+    [
+      "Bartók Béla – Liszt Ferenc Zeneművészeti Egyetem",
+      "https://concert.lisztacademy.hu/news/the-bartok-world-competition-and-festival-kicked-off-with-unique-programmes-109719"
+    ],
+    [
+      "Bartók 1906-os gyűjtése – HUN-REN Zenetudományi Intézet",
+      "https://bartok-nepzene.zti.hu/hu/browse/record/BB042-L002-01/"
+    ],
+    [
+      "Neumann János – Institute for Advanced Study",
+      "https://www.ias.edu/von-neumann"
     ]
   ]
 }
