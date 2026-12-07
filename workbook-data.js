@@ -1,4 +1,307 @@
 const workbook = {
+
+ "1a": [
+  {
+   "id": "M1A1",
+   "title": "Tantárgyak és helyek",
+   "help": "Egészítsd ki a mondatot. Ha kell, válassz a felkínált szavakból.",
+   "items": [
+    {
+     "prompt": "In ___ we learn about living things.",
+     "answer": "biology",
+     "wrong": [
+      "history",
+      "maths"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "We use computers in ___.",
+     "answer": "IT",
+     "wrong": [
+      "PE",
+      "geography"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "We play volleyball in the ___.",
+     "answer": "gym",
+     "wrong": [
+      "science lab",
+      "computer room"
+     ],
+     "alternatives": []
+    }
+   ]
+  },
+  {
+   "id": "M1A2",
+   "title": "Kérdések és időpontok",
+   "help": "Do/does után alapige. Óra előtt at, nap előtt on.",
+   "items": [
+    {
+     "prompt": "___ Ben like chemistry?",
+     "answer": "Does",
+     "wrong": [
+      "Do",
+      "Is"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Ben doesn't ___ chemistry.",
+     "answer": "like",
+     "wrong": [
+      "likes",
+      "liking"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "We have PE ___ Wednesday ___ ten.",
+     "answer": "on / at",
+     "wrong": [
+      "at / on",
+      "in / at"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd angolul: Péntekenként kilenckor kezdünk.",
+     "answer": "We start at nine on Fridays.",
+     "wrong": [
+      "We start on nine at Fridays.",
+      "We starts at nine on Fridays."
+     ],
+     "alternatives": [
+      "On Fridays we start at nine."
+     ]
+    }
+   ]
+  }
+ ],
+ "1b": [
+  {
+   "id": "M1B1",
+   "title": "Házimunka és szórend",
+   "help": "Rakd helyre a szokást jelölő szót, vagy egészítsd ki a kifejezést.",
+   "items": [
+    {
+     "prompt": "___ the rubbish.",
+     "answer": "Take out",
+     "wrong": [
+      "Cook",
+      "Iron"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "I often ___ the windows.",
+     "answer": "clean",
+     "wrong": [
+      "cleans",
+      "cleaning"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd angolul: Általában fáradt vagyok.",
+     "answer": "I am usually tired.",
+     "wrong": [
+      "I usually tired am.",
+      "I am tired usually."
+     ],
+     "alternatives": [
+      "I’m usually tired."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M1B2",
+   "title": "Heti beosztás",
+   "help": "Nora hétfőn és csütörtökön porszívózik. Vasárnap főz. Válaszolj ennek alapján!",
+   "items": [
+    {
+     "prompt": "How often does Nora hoover?",
+     "answer": "Twice a week.",
+     "wrong": [
+      "Every day.",
+      "Once a month."
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "When does Nora cook?",
+     "answer": "On Sunday.",
+     "wrong": [
+      "On Monday.",
+      "On Thursday."
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd angolul: Milyen gyakran porszívózol?",
+     "answer": "How often do you hoover?",
+     "wrong": [
+      "How often you do hoover?",
+      "How often does you hoover?"
+     ],
+     "alternatives": [
+      "How often do you vacuum?"
+     ]
+    }
+   ]
+  }
+ ],
+ "1c": [
+  {
+   "id": "M1C1",
+   "title": "Iskolai terek és idő",
+   "help": "A clock on the roof = óra a tetőn. Az időpont elé at kerül.",
+   "items": [
+    {
+     "prompt": "There is a clock on the ___.",
+     "answer": "roof",
+     "wrong": [
+      "break",
+      "rugby"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "I play rugby ___ school. School finishes first.",
+     "answer": "after",
+     "wrong": [
+      "before",
+      "on"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "I eat lunch ___ half past twelve.",
+     "answer": "at",
+     "wrong": [
+      "in",
+      "on"
+     ],
+     "alternatives": []
+    }
+   ]
+  },
+  {
+   "id": "M1C2",
+   "title": "Kérdések és rövid válaszok",
+   "help": "Figyelj az igére: does után alapige, állításban he/she mellett sokszor -s.",
+   "items": [
+    {
+     "prompt": "How often does Ava ___ to the library?",
+     "answer": "go",
+     "wrong": [
+      "goes",
+      "going"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Ava never ___ computer games at school.",
+     "answer": "plays",
+     "wrong": [
+      "play",
+      "playing"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd angolul: A fiú hetente kétszer rögbizik.",
+     "answer": "He plays rugby twice a week.",
+     "wrong": [
+      "He play rugby twice a week.",
+      "He plays rugby two a week."
+     ],
+     "alternatives": [
+      "The boy plays rugby twice a week."
+     ]
+    }
+   ]
+  }
+ ],
+ "1d": [
+  {
+   "id": "M1D1",
+   "title": "Jókívánságok",
+   "help": "Válaszd azt a mondatot, amelyik illik a helyzethez!",
+   "items": [
+    {
+     "prompt": "You and Mia both have a match. Mia says “Good luck!”",
+     "answer": "Thanks! You too!",
+     "wrong": [
+      "Good night!",
+      "Sorry!"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Your friend is going to a theme park. Say …",
+     "answer": "Have fun!",
+     "wrong": [
+      "See you yesterday!",
+      "You’re welcome!"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Your brother has a test today. Say …",
+     "answer": "Good luck!",
+     "wrong": [
+      "Good morning, class!",
+      "Thanks for dinner!"
+     ],
+     "alternatives": []
+    }
+   ]
+  },
+  {
+   "id": "M1D2",
+   "title": "Heti rutin: kérdezz és válaszolj",
+   "help": "A kérdéshez do/does, a megszokott cselekvéshez Present Simple kell.",
+   "items": [
+    {
+     "prompt": "Rakd sorrendbe: do / after school / you / what / do",
+     "answer": "What do you do after school?",
+     "wrong": [
+      "What you do after school?",
+      "What do you does after school?"
+     ],
+     "alternatives": []
+    },
+    {
+     "prompt": "Írd angolul: Milyen gyakran focizol?",
+     "answer": "How often do you play football?",
+     "wrong": [
+      "How often you play football?",
+      "How often does you play football?"
+     ],
+     "alternatives": [
+      "How often do you play soccer?"
+     ]
+    },
+    {
+     "prompt": "Írd angolul: Szombatonként általában korán kelek.",
+     "answer": "I usually get up early on Saturdays.",
+     "wrong": [
+      "I get usually up early on Saturdays.",
+      "I usually gets up early on Saturdays."
+     ],
+     "alternatives": [
+      "On Saturdays I usually get up early."
+     ]
+    }
+   ]
+  }
+ ],
+
   "3a": [
     {
       "id": "23A",

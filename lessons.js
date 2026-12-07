@@ -1,5 +1,1022 @@
 // Egy új lecke hozzáadásához másold az egyik objektum szerkezetét, adj új id-t.
 const lessons = [
+// Module 1 themes, with original learner texts and exercises.
+{
+ "id": "1a",
+ "title": "1a · My school day",
+ "theme": "Tantárgyak, iskola és sport · Present Simple · időpontok",
+ "reading": [
+  [
+   "I go to Brook Park School.",
+   "A Brook Park Iskolába járok.",
+   "Áj góu tö Bruk Pák szkúl."
+  ],
+  [
+   "School starts at nine.",
+   "Az iskola kilenckor kezdődik.",
+   "Szkúl sztátsz et nájn."
+  ],
+  [
+   "On Tuesdays, we have science in the lab.",
+   "Keddenként a laborban van természettudomány-óránk.",
+   "On tjúzdéjz, ví hev szájönsz in dö leb."
+  ],
+  [
+   "My friend Leo likes history, but I like maths.",
+   "Leo barátom a történelmet szereti, de én a matekot.",
+   "Máj frend Líó lájksz hisztöri, bát áj lájk methsz."
+  ],
+  [
+   "After school, we play basketball in the gym.",
+   "Iskola után a tornateremben kosarazunk.",
+   "Áftö szkúl, ví pléj bászkitból in dö dzsim."
+  ],
+  [
+   "Leo trains until five. I go home before five.",
+   "Leo ötig edz. Én öt előtt hazamegyek.",
+   "Líó tréjnz ántil fájv. Áj góu hóum bifó fájv."
+  ]
+ ],
+ "short": [
+  [
+   "I go to Brook Park School.",
+   "A Brook Park Iskolába járok.",
+   "Áj góu tö Bruk Pák szkúl."
+  ],
+  [
+   "School starts at nine.",
+   "Az iskola kilenckor kezdődik.",
+   "Szkúl sztátsz et nájn."
+  ],
+  [
+   "On Tuesdays, we have science in the lab.",
+   "Keddenként a laborban van természettudomány-óránk.",
+   "On tjúzdéjz, ví hev szájönsz in dö leb."
+  ]
+ ],
+ "vocab": [
+  [
+   "maths",
+   "matematika",
+   "methsz"
+  ],
+  [
+   "history",
+   "történelem",
+   "hisztöri"
+  ],
+  [
+   "geography",
+   "földrajz",
+   "dzsiográfi"
+  ],
+  [
+   "biology",
+   "biológia",
+   "bájolödzsi"
+  ],
+  [
+   "chemistry",
+   "kémia",
+   "kemisztri"
+  ],
+  [
+   "physics",
+   "fizika",
+   "fiziksz"
+  ],
+  [
+   "PE",
+   "testnevelés",
+   "pí í"
+  ],
+  [
+   "IT",
+   "informatika",
+   "áj tí"
+  ],
+  [
+   "classroom",
+   "tanterem",
+   "klászrúm"
+  ],
+  [
+   "science lab",
+   "természettudományos labor",
+   "szájönsz leb"
+  ],
+  [
+   "computer room",
+   "számítógépterem",
+   "kömpjútö rúm"
+  ],
+  [
+   "gym",
+   "tornaterem",
+   "dzsim"
+  ]
+ ],
+ "grammar": [
+  [
+   "Állítás: I play, Leo plays",
+   "I play basketball. Leo plays basketball.",
+   "Kosarazom. Leo kosarazik.",
+   "Szokásról beszélünk. I/you/we/they után play, he/she/it után plays."
+  ],
+  [
+   "Kérdés és tagadás",
+   "Does Leo like maths? He does not like maths.",
+   "Leo szereti a matekot? Nem szereti a matekot.",
+   "Does és doesn't után alapige: like, nem likes. You után do és don't."
+  ],
+  [
+   "Mikor? at, on, in",
+   "We start at nine on Tuesdays.",
+   "Keddenként kilenckor kezdünk.",
+   "at + pontos idő; on + nap; in + hónap, évszak vagy napszak: in September, in the morning. Brit angolban: at the weekend."
+  ],
+  [
+   "Előtt, után, valameddig",
+   "Leo trains until five.",
+   "Leo ötig edz.",
+   "before = előtt, after = után, until = valameddig. Az until a befejezés határát adja."
+  ],
+  [
+   "Hallgasd a különbséget: e vagy í?",
+   "Pen. Green. Desk. Team.",
+   "Toll. Zöld. Íróasztal. Csapat.",
+   "A pen és desk rövid e hangú; a green és team hosszú í hangú. Hallgasd meg, majd mondd utánuk!"
+  ]
+ ],
+ "q": [
+  [
+   "Leo ___ history.",
+   "likes",
+   "like",
+   "liking"
+  ],
+  [
+   "___ you like maths?",
+   "Do",
+   "Does",
+   "Are"
+  ],
+  [
+   "Does she ___ basketball?",
+   "play",
+   "plays",
+   "playing"
+  ],
+  [
+   "We start ___ nine.",
+   "at",
+   "in",
+   "on"
+  ],
+  [
+   "We have science ___ Tuesdays.",
+   "on",
+   "in",
+   "at"
+  ],
+  [
+   "Write the month: ___ September.",
+   "in",
+   "on",
+   "at"
+  ],
+  [
+   "We play basketball ___ school. It finishes first.",
+   "after",
+   "before",
+   "until"
+  ]
+ ],
+ "readQs": [
+  [
+   "When does school start?",
+   "At nine.",
+   "At eight.",
+   "At ten."
+  ],
+  [
+   "Where do they have science?",
+   "In the lab.",
+   "In the gym.",
+   "At home."
+  ],
+  [
+   "What does Leo like?",
+   "History.",
+   "Maths.",
+   "PE."
+  ],
+  [
+   "How long does Leo train?",
+   "Until five.",
+   "Until six.",
+   "Until four."
+  ]
+ ],
+ "listen": [
+  [
+   "On Friday I have music at ten. After lunch I go to the gym.",
+   "Mikor van a zeneóra?",
+   "Tízkor.",
+   "Kilenc órakor.",
+   "Ebéd után."
+  ],
+  [
+   "Ella likes geography. After school, she meets her friends in the computer room.",
+   "Hol találkozik Ella a barátaival?",
+   "A számítógépteremben.",
+   "A tornateremben.",
+   "A laborban."
+  ]
+ ],
+ "writing": [
+  [
+   "Kedden kilenckor kezdünk.",
+   "We start at nine on Tuesday.",
+   "On Tuesday we start at nine."
+  ],
+  [
+   "Szereted a matekot?",
+   "Do you like maths?",
+   "Do you like math?"
+  ],
+  [
+   "Leo nem szereti a fizikát.",
+   "Leo does not like physics.",
+   "Leo doesn't like physics."
+  ]
+ ],
+ "talk": [
+  "Mutasd be az iskoládat!",
+  "Mondj három rövid mondatot: mikor kezdődik a tanítás, mi a kedvenc tárgyad, és mit csinálsz utána?",
+  "School starts at … / I like … / After school, I …"
+ ],
+ "models": [
+  [
+   "I play basketball. Leo plays basketball.",
+   "Kosarazom. Leo kosarazik.",
+   "Áj pléj bászkitból. Líó pléjz bászkitból."
+  ],
+  [
+   "Does Leo like maths? He does not like maths.",
+   "Leo szereti a matekot? Nem szereti a matekot.",
+   "Dáz Líó lájk methsz? Hí dáz not lájk methsz."
+  ],
+  [
+   "We start at nine on Tuesdays.",
+   "Keddenként kilenckor kezdünk.",
+   "Ví sztát et nájn on tjúzdéjz."
+  ],
+  [
+   "Leo trains until five.",
+   "Leo ötig edz.",
+   "Líó tréjnz ántil fájv."
+  ],
+  [
+   "Pen. Green. Desk. Team.",
+   "Toll. Zöld. Íróasztal. Csapat.",
+   "Pen. Grín. Deszk. Tím."
+  ]
+ ]
+},
+{
+ "id": "1b",
+ "title": "1b · At home",
+ "theme": "Házimunka · always, usually, often, sometimes, never · How often?",
+ "reading": [
+  [
+   "On Saturdays, our family helps at home.",
+   "Szombatonként a családunk otthon segít.",
+   "On szetödéjz, áuö femöli helpsz et hóum."
+  ],
+  [
+   "I usually wash the dishes after breakfast.",
+   "Reggeli után általában én mosogatok.",
+   "Áj júzsöli vos dö disiz áftö brekföszt."
+  ],
+  [
+   "My sister often tidies her room.",
+   "A nővérem gyakran rendet rak a szobájában.",
+   "Máj szisztö ofön tájdiz hö rúm."
+  ],
+  [
+   "Dad sometimes cooks lunch, but he never washes the car on Saturdays.",
+   "Apa néha ebédet főz, de szombatonként sosem mossa le az autót.",
+   "Ded számtájmz kuksz láncs, bát hí nevö vosiz dö ká on szetödéjz."
+  ],
+  [
+   "I take out the rubbish twice a week.",
+   "Hetente kétszer viszem ki a szemetet.",
+   "Áj téjk áut dö rábis tvájsz ö vík."
+  ],
+  [
+   "We are usually free in the afternoon.",
+   "Délután általában szabadok vagyunk.",
+   "Ví á júzsöli frí in di áftönún."
+  ]
+ ],
+ "short": [
+  [
+   "On Saturdays, our family helps at home.",
+   "Szombatonként a családunk otthon segít.",
+   "On szetödéjz, áuö femöli helpsz et hóum."
+  ],
+  [
+   "I usually wash the dishes after breakfast.",
+   "Reggeli után általában én mosogatok.",
+   "Áj júzsöli vos dö disiz áftö brekföszt."
+  ],
+  [
+   "My sister often tidies her room.",
+   "A nővérem gyakran rendet rak a szobájában.",
+   "Máj szisztö ofön tájdiz hö rúm."
+  ]
+ ],
+ "vocab": [
+  [
+   "do the washing-up",
+   "elmosogat",
+   "dú dö vosing áp"
+  ],
+  [
+   "do the washing",
+   "mos (ruhát)",
+   "dú dö vosing"
+  ],
+  [
+   "clean the windows",
+   "ablakot pucol",
+   "klín dö vindóuz"
+  ],
+  [
+   "cook",
+   "főz",
+   "kuk"
+  ],
+  [
+   "hoover",
+   "porszívózik",
+   "húvö"
+  ],
+  [
+   "iron clothes",
+   "ruhát vasal",
+   "ájön klóuz"
+  ],
+  [
+   "take out the rubbish",
+   "kiviszi a szemetet",
+   "téjk áut dö rábis"
+  ],
+  [
+   "tidy my room",
+   "rendet rakok a szobámban",
+   "tájdi máj rúm"
+  ],
+  [
+   "wash the car",
+   "autót mos",
+   "vos dö ká"
+  ],
+  [
+   "twice a week",
+   "hetente kétszer",
+   "tvájsz ö vík"
+  ],
+  [
+   "usually",
+   "általában",
+   "júzsöli"
+  ],
+  [
+   "never",
+   "soha",
+   "nevö"
+  ]
+ ],
+ "grammar": [
+  [
+   "Milyen gyakran?",
+   "I usually tidy my room.",
+   "Általában rendet rakok a szobámban.",
+   "always: mindig; usually: általában; often: gyakran; sometimes: néha; never: soha. Ezek a főige elé kerülnek."
+  ],
+  [
+   "A be után",
+   "We are usually free.",
+   "Általában szabadok vagyunk.",
+   "Az am/is/are után áll a gyakoriságot jelölő szó: She is often busy."
+  ],
+  [
+   "How often?",
+   "How often do you wash the car?",
+   "Milyen gyakran mosod le az autót?",
+   "How often + do/does + alany + alapige? Válasz: once a week, twice a week vagy every day."
+  ]
+ ],
+ "q": [
+  [
+   "I ___ my room on Saturdays.",
+   "tidy",
+   "tidies",
+   "tidying"
+  ],
+  [
+   "She ___ tidies her room.",
+   "often",
+   "twice a week",
+   "every day"
+  ],
+  [
+   "Choose the usual word order.",
+   "We are usually free.",
+   "We usually are free.",
+   "Usually are we free."
+  ],
+  [
+   "How often ___ Leo cook?",
+   "does",
+   "do",
+   "is"
+  ],
+  [
+   "How often do you ___ the windows?",
+   "clean",
+   "cleans",
+   "cleaning"
+  ],
+  [
+   "Twice a week means …",
+   "hetente kétszer",
+   "kéthetente",
+   "minden másnap"
+  ]
+ ],
+ "readQs": [
+  [
+   "When do I usually wash the dishes?",
+   "After breakfast.",
+   "Before breakfast.",
+   "After dinner."
+  ],
+  [
+   "Who often tidies her room?",
+   "My sister.",
+   "Dad.",
+   "My friend."
+  ],
+  [
+   "What does Dad sometimes do?",
+   "He cooks lunch.",
+   "He washes the car.",
+   "He cleans the windows."
+  ],
+  [
+   "How often do I take out the rubbish?",
+   "Twice a week.",
+   "Every day.",
+   "Once a month."
+  ]
+ ],
+ "listen": [
+  [
+   "I never iron clothes. I wash the car on Sunday.",
+   "Mit csinál vasárnap?",
+   "Lemossa az autót.",
+   "Ruhát vasal.",
+   "Ablakot pucol."
+  ],
+  [
+   "Sam hoovers once a week. He cleans the windows once a month.",
+   "Milyen gyakran porszívózik Sam?",
+   "Hetente egyszer.",
+   "Havonta egyszer.",
+   "Hetente kétszer."
+  ]
+ ],
+ "writing": [
+  [
+   "Gyakran porszívózom.",
+   "I often hoover.",
+   "I often vacuum."
+  ],
+  [
+   "A nővérem soha nem mos autót.",
+   "My sister never washes the car."
+  ],
+  [
+   "Milyen gyakran főzöl?",
+   "How often do you cook?"
+  ]
+ ],
+ "talk": [
+  "Ki mit csinál otthon?",
+  "Kérdezd a párodat három házimunkáról, és jegyezz meg egy választ!",
+  "How often do you …? / I usually … / I … twice a week."
+ ],
+ "models": [
+  [
+   "I usually tidy my room.",
+   "Általában rendet rakok a szobámban.",
+   "Áj júzsöli tájdi máj rúm."
+  ],
+  [
+   "We are usually free.",
+   "Általában szabadok vagyunk.",
+   "Ví á júzsöli frí."
+  ],
+  [
+   "How often do you wash the car?",
+   "Milyen gyakran mosod le az autót?",
+   "Háu ofön dú jú vos dö ká?"
+  ]
+ ]
+},
+{
+ "id": "1c",
+ "title": "1c · A tour of my school",
+ "theme": "Iskolai terek · Present Simple, gyakoriság és időpontok együtt",
+ "reading": [
+  [
+   "Welcome to River School!",
+   "Üdv a River Iskolában!",
+   "Velkám tö Rivö szkúl!"
+  ],
+  [
+   "The library is on the first floor.",
+   "A könyvtár az első emeleten van.",
+   "Dö lájbröri iz on dö förszt fló."
+  ],
+  [
+   "There is a canteen next to the library.",
+   "A könyvtár mellett van egy menza.",
+   "Deör iz ö kentín nekszt tö dö lájbröri."
+  ],
+  [
+   "We usually eat there at half past twelve.",
+   "Általában fél egykor eszünk ott.",
+   "Ví júzsöli ít deör et háf pászt tvelv."
+  ],
+  [
+   "We have two breaks before lunch.",
+   "Ebéd előtt két szünetünk van.",
+   "Ví hev tú bréjksz bifó láncs."
+  ],
+  [
+   "I often play rugby after school, but on Fridays I go to the library.",
+   "Iskola után gyakran rögbizem, de péntekenként a könyvtárba megyek.",
+   "Áj ofön pléj rágbi áftö szkúl, bát on frájdéjz áj góu tö dö lájbröri."
+  ]
+ ],
+ "short": [
+  [
+   "Welcome to River School!",
+   "Üdv a River Iskolában!",
+   "Velkám tö Rivö szkúl!"
+  ],
+  [
+   "The library is on the first floor.",
+   "A könyvtár az első emeleten van.",
+   "Dö lájbröri iz on dö förszt fló."
+  ],
+  [
+   "There is a canteen next to the library.",
+   "A könyvtár mellett van egy menza.",
+   "Deör iz ö kentín nekszt tö dö lájbröri."
+  ]
+ ],
+ "vocab": [
+  [
+   "library",
+   "könyvtár",
+   "lájbröri"
+  ],
+  [
+   "first floor",
+   "első emelet",
+   "förszt fló"
+  ],
+  [
+   "canteen",
+   "menza",
+   "kentín"
+  ],
+  [
+   "next to",
+   "mellett",
+   "nekszt tö"
+  ],
+  [
+   "roof",
+   "tető",
+   "rúf"
+  ],
+  [
+   "break",
+   "szünet",
+   "bréjk"
+  ],
+  [
+   "rugby",
+   "rögbi",
+   "rágbi"
+  ],
+  [
+   "before lunch",
+   "ebéd előtt",
+   "bifó láncs"
+  ],
+  [
+   "half past twelve",
+   "fél egy (12:30)",
+   "háf pászt tvelv"
+  ]
+ ],
+ "grammar": [
+  [
+   "Iskolai helyek",
+   "There is a library next to the gym.",
+   "A tornaterem mellett van egy könyvtár.",
+   "Egy helyről: there is. Több helyről: there are. A next to azt jelenti: mellett."
+  ],
+  [
+   "Szokás és időpont",
+   "I often read in the library after school.",
+   "Iskola után gyakran olvasok a könyvtárban.",
+   "often a read előtt; after school az idő. Brit angolban a fél egy half past twelve: az előző órát mondjuk."
+  ],
+  [
+   "Harmadik személy és tagadás",
+   "Mia does not play rugby on Fridays.",
+   "Mia péntekenként nem rögbizik.",
+   "does not vagy doesn't után mindig alapige következik: play."
+  ]
+ ],
+ "q": [
+  [
+   "There ___ a canteen.",
+   "is",
+   "are",
+   "do"
+  ],
+  [
+   "There ___ two classrooms.",
+   "are",
+   "is",
+   "does"
+  ],
+  [
+   "We eat ___ half past twelve.",
+   "at",
+   "on",
+   "in"
+  ],
+  [
+   "Tom ___ plays rugby after school.",
+   "often",
+   "at",
+   "before"
+  ],
+  [
+   "Mia doesn't ___ rugby.",
+   "play",
+   "plays",
+   "playing"
+  ],
+  [
+   "We have two breaks ___ lunch. The breaks are earlier.",
+   "before",
+   "after",
+   "on"
+  ]
+ ],
+ "readQs": [
+  [
+   "Where is the library?",
+   "On the first floor.",
+   "On the ground floor.",
+   "On the roof."
+  ],
+  [
+   "What is next to the library?",
+   "The canteen.",
+   "The gym.",
+   "The playground."
+  ],
+  [
+   "When do they usually eat?",
+   "At half past twelve.",
+   "At twelve.",
+   "At half past one."
+  ],
+  [
+   "Where does the speaker go on Fridays?",
+   "To the library.",
+   "To the gym.",
+   "To the canteen."
+  ]
+ ],
+ "listen": [
+  [
+   "The gym is next to the playground, not next to the canteen.",
+   "Mi mellett van a tornaterem?",
+   "A játszótér mellett.",
+   "A menza mellett.",
+   "A könyvtár mellett."
+  ],
+  [
+   "On Thursdays I usually read in the library after school.",
+   "Mikor olvas a beszélő csütörtökön?",
+   "Iskola után.",
+   "Iskola előtt.",
+   "A nagyszünetben."
+  ]
+ ],
+ "writing": [
+  [
+   "A könyvtár mellett van egy menza.",
+   "There is a canteen next to the library.",
+   "There's a canteen next to the library."
+  ],
+  [
+   "Fél egykor ebédelünk.",
+   "We have lunch at half past twelve.",
+   "We eat lunch at half past twelve."
+  ],
+  [
+   "Péntekenként gyakran rögbizem.",
+   "I often play rugby on Fridays.",
+   "On Fridays I often play rugby."
+  ]
+ ],
+ "talk": [
+  "Iskolai körséta",
+  "Rajzolj két iskolai helyet. A párod mondjon hozzájuk egy helyet és egy szokást.",
+  "There is … next to … / We usually … at …"
+ ],
+ "models": [
+  [
+   "There is a library next to the gym.",
+   "A tornaterem mellett van egy könyvtár.",
+   "Deör iz ö lájbröri nekszt tö dö dzsim."
+  ],
+  [
+   "I often read in the library after school.",
+   "Iskola után gyakran olvasok a könyvtárban.",
+   "Áj ofön ríd in dö lájbröri áftö szkúl."
+  ],
+  [
+   "Mia does not play rugby on Fridays.",
+   "Mia péntekenként nem rögbizik.",
+   "Míö dáz not pléj rágbi on frájdéjz."
+  ]
+ ]
+},
+{
+ "id": "1d",
+ "title": "1d · My week",
+ "theme": "Heti rutin · kérdezz, válaszolj, kívánj sok szerencsét!",
+ "reading": [
+  [
+   "We have a school match on Friday.",
+   "Pénteken iskolai meccsünk van.",
+   "Ví hev ö szkúl macs on frájdéj."
+  ],
+  [
+   "Mia practises after school twice a week.",
+   "Mia hetente kétszer gyakorol iskola után.",
+   "Míö praktisziz áftö szkúl tvájsz ö vík."
+  ],
+  [
+   "Does Leo practise on weekdays? Yes, he does.",
+   "Leo gyakorol hétköznapokon? Igen.",
+   "Dáz Líó praktisz on víkdéjz? Jesz, hí dáz."
+  ],
+  [
+   "What does he usually do at the weekend?",
+   "Mit szokott csinálni hétvégén?",
+   "Vot dáz hí júzsöli dú et dö víkend?"
+  ],
+  [
+   "He goes cycling with his friends.",
+   "Biciklizni jár a barátaival.",
+   "Hí góuz szájkling vid hiz frendz."
+  ],
+  [
+   "Mia says, ‘Good luck, Leo!’ He says, ‘Thanks!’",
+   "Mia azt mondja: „Sok szerencsét, Leo!” Ő így felel: „Köszi!”",
+   "Míö szez: gud lák, Líó! Hí szez: thenksz!"
+  ]
+ ],
+ "short": [
+  [
+   "We have a school match on Friday.",
+   "Pénteken iskolai meccsünk lesz.",
+   "Ví hev ö szkúl mecs on frájdéj."
+  ],
+  [
+   "Mia practises after school twice a week.",
+   "Mia hetente kétszer gyakorol iskola után.",
+   "Míö praktisziz áftö szkúl tvájsz ö vík."
+  ],
+  [
+   "Does Leo practise on weekdays? Yes, he does.",
+   "Leo gyakorol hétköznapokon? Igen.",
+   "Dáz Líó praktisz on víkdéjz? Jesz, hí dáz."
+  ]
+ ],
+ "vocab": [
+  [
+   "school match",
+   "iskolai meccs",
+   "szkúl macs"
+  ],
+  [
+   "practise",
+   "gyakorol",
+   "praktisz"
+  ],
+  [
+   "on weekdays",
+   "hétköznapokon",
+   "on víkdéjz"
+  ],
+  [
+   "at the weekend",
+   "hétvégén",
+   "et dö víkend"
+  ],
+  [
+   "go cycling",
+   "biciklizni jár",
+   "góu szájkling"
+  ],
+  [
+   "Good luck!",
+   "Sok szerencsét!",
+   "gud lák"
+  ],
+  [
+   "Have fun!",
+   "Jó szórakozást!",
+   "hev fán"
+  ],
+  [
+   "Thanks!",
+   "Köszönöm!",
+   "thenksz"
+  ],
+  [
+   "You too!",
+   "Neked is!",
+   "jú tú"
+  ]
+ ],
+ "grammar": [
+  [
+   "Kérdezz a hét szokásairól!",
+   "What does Leo do after school?",
+   "Mit csinál Leo iskola után?",
+   "Kérdőszó + do/does + alany + alapige. Második do = csinál."
+  ],
+  [
+   "Röviden válaszolj!",
+   "Does Leo practise? Yes, he does.",
+   "Gyakorol Leo? Igen.",
+   "Yes, he does. / No, he doesn't. You/we/they mellett: do / don't."
+  ],
+  [
+   "Jókívánság és válasz",
+   "Good luck! Thanks! You too!",
+   "Sok szerencsét! Köszi! Neked is!",
+   "A You too! akkor jó, ha a másiknak is jól jön ugyanaz a jókívánság. Ha csak te játszol meccset: Thanks!"
+  ]
+ ],
+ "q": [
+  [
+   "___ does Mia practise? Twice a week.",
+   "How often",
+   "Where",
+   "Who"
+  ],
+  [
+   "Does Leo practise? Yes, he ___.",
+   "does",
+   "do",
+   "is"
+  ],
+  [
+   "Mia usually ___ after school.",
+   "practises",
+   "practise",
+   "practising"
+  ],
+  [
+   "Your friend has a match. Say …",
+   "Good luck!",
+   "Good night!",
+   "You're welcome!"
+  ],
+  [
+   "Only you have a test. Your friend says Good luck. Say …",
+   "Thanks!",
+   "Thanks, you too!",
+   "Sorry!"
+  ],
+  [
+   "Choose the correct question.",
+   "What do you do on Fridays?",
+   "What you do on Fridays?",
+   "What do you does on Fridays?"
+  ]
+ ],
+ "readQs": [
+  [
+   "When is the match?",
+   "On Friday.",
+   "On Monday.",
+   "At the weekend."
+  ],
+  [
+   "How often does Mia practise?",
+   "Twice a week.",
+   "Once a week.",
+   "Every day."
+  ],
+  [
+   "Who goes cycling?",
+   "Leo.",
+   "Mia.",
+   "The teacher."
+  ],
+  [
+   "What does Mia say to Leo?",
+   "Good luck!",
+   "Good night!",
+   "Have a nice day!"
+  ]
+ ],
+ "listen": [
+  [
+   "I like art, but I don't like physics. On Mondays I play tennis after school.",
+   "Melyik tantárgyat szereti a beszélő?",
+   "A rajzot.",
+   "A fizikát.",
+   "A történelmet."
+  ],
+  [
+   "I usually take the rubbish out on Tuesdays. This week my sister does it.",
+   "Ki viszi ki a szemetet ezen a héten?",
+   "A lánytestvére.",
+   "A beszélő.",
+   "Az apukája."
+  ]
+ ],
+ "writing": [
+  [
+   "Milyen gyakran gyakorolsz?",
+   "How often do you practise?",
+   "How often do you practice?"
+  ],
+  [
+   "Hétköznapokon focizom.",
+   "I play football on weekdays.",
+   "On weekdays I play football."
+  ],
+  [
+   "Sok szerencsét!",
+   "Good luck!"
+  ]
+ ],
+ "talk": [
+  "Ismerd meg a párod hetét!",
+  "Kérdezd meg, mit csinál hétvégén, és milyen gyakran sportol. Mutasd be egy mondatban, majd kívánj neki valami jót!",
+  "What do you do at the weekend? / How often do you …? / My partner usually …"
+ ],
+ "models": [
+  [
+   "What does Leo do after school?",
+   "Mit csinál Leo iskola után?",
+   "Vot dáz Líó dú áftö szkúl?"
+  ],
+  [
+   "Does Leo practise? Yes, he does.",
+   "Gyakorol Leo? Igen.",
+   "Dáz Líó praktisz? Jesz, hí dáz."
+  ],
+  [
+   "Good luck! Thanks! You too!",
+   "Sok szerencsét! Köszi! Neked is!",
+   "Gud lák! Thenksz! Jú tú!"
+  ]
+ ]
+},
+
 {
 id:'3a',title:'3a · Life events',theme:'Életünk eseményei · Past Simple',
 reading:[

@@ -18,7 +18,8 @@ const end=app.indexOf('function speakTeachingText',start);
 if(start<0||end<0)throw Error('Missing teaching data');
 const {lessons,teachingPronunciation,edisonSentenceRows}=new Function(lessonsSrc+'\n'+app.slice(start,end)+'\nreturn {lessons,teachingPronunciation,edisonSentenceRows}')();
 const tasks={};
-for(const l of lessons)for(const g of ['reading','short','vocab','listen']){
+for(const l of lessons)for(const g of ['reading','short','vocab','listen','models']){
+ if(!Array.isArray(l[g]))continue;
  l[g].forEach((row,i)=>tasks[l.id+'/'+g+i+'.mp3']=row[0]);
  if(['reading','short'].includes(g))tasks[l.id+'/'+g+'full.mp3']=l[g].map(row=>row[0]).join(' ');
 }
