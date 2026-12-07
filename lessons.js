@@ -52,4 +52,619 @@ readQs:[['Where was Cousteau from?','France.','Italy.','Poland.'],['What did he 
 listen:[['Tom was born in London in 2012. He loves films.','Hol született Tom?','Londonban.','Párizsban.','Rómában.'],['My uncle was an explorer. He travelled to Asia and Africa.','Melyik két földrészre utazott?','Ázsiába és Afrikába.','Európába és Ázsiába.','Afrikába és Ausztráliába.'],['She was a scientist and won an award in 2019.','Mikor nyert díjat?','2019-ben.','2018-ban.','2020-ban.']],
 writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.'],['Az óceánt kutatta. (férfi)','He explored the ocean.'],['Hol született? (férfi)','Where was he born?'],['Két Nobel-díjat nyert. (nő)','She won two Nobel Prizes.'],['1910-ben született. (férfi)','He was born in 1910.']],talk:['Rövid életrajz','Válassz egy híres embert, és írj róla 4 mondatot: születése, foglalkozása, híres tette, érdekesség.','He/She was born in … / He/She was a … / He/She …']
 }
+,
+{
+  "id": "hu-famous",
+  "title": "Famous Hungarians · Híres magyarok",
+  "theme": "3D kiegészítő lecke · Kezdő angol · He / She · Past Simple",
+  "people": [
+    {
+      "name": "Ernő Rubik",
+      "hu": "Rubik Ernő",
+      "icon": "🧩",
+      "field": "The cube · A bűvös kocka",
+      "rows": [
+        [
+          "He is a Hungarian inventor.",
+          "Magyar feltaláló.",
+          "hí iz ö hangériön inventö."
+        ],
+        [
+          "He invented the Rubik's Cube in 1974.",
+          "1974-ben feltalálta a Rubik-kockát.",
+          "hí inventid dö Rubiksz kjúb in nájntín szevönti fór."
+        ],
+        [
+          "The cube has six faces.",
+          "A kockának hat oldala (lapja) van.",
+          "dö kjúb hez sziksz féjsziz."
+        ]
+      ],
+      "q": [
+        "What did he invent? – Mit talált fel?",
+        "The Rubik's Cube",
+        "A football",
+        "A pen"
+      ],
+      "fact": "A hat lap színeinek rendezése igazi logikai kihívás."
+    },
+    {
+      "name": "Ferenc Puskás",
+      "hu": "Puskás Ferenc",
+      "icon": "⚽",
+      "field": "Football · Labdarúgás",
+      "rows": [
+        [
+          "He was a famous footballer.",
+          "Híres labdarúgó volt.",
+          "hí voz ö féjmösz futbólö."
+        ],
+        [
+          "He played for Hungary.",
+          "Magyarország válogatottjában játszott.",
+          "hí pléjd fö Hangöri."
+        ],
+        [
+          "He won an Olympic gold medal in 1952.",
+          "1952-ben olimpiai aranyérmet nyert.",
+          "hí van ön olimpik góuld medöl in nájntín fifti tú."
+        ]
+      ],
+      "q": [
+        "What sport did he play? – Milyen sportot űzött?",
+        "Football",
+        "Chess",
+        "Tennis"
+      ],
+      "fact": "Kivételes bal lábáról is ismert volt."
+    },
+    {
+      "name": "Judit Polgár",
+      "hu": "Polgár Judit",
+      "icon": "♟️",
+      "field": "Chess · Sakk",
+      "rows": [
+        [
+          "She is a Hungarian chess player.",
+          "Magyar sakkozó.",
+          "sí iz ö hangériön csesz pléjö."
+        ],
+        [
+          "She became a grandmaster at fifteen.",
+          "Tizenöt évesen nagymester lett.",
+          "sí bikéjm ö grendmásztö et fiftín."
+        ],
+        [
+          "She played against the best chess players.",
+          "A legjobb sakkozók ellen játszott.",
+          "sí pléjd ögenszt dö beszt csesz pléjöz."
+        ]
+      ],
+      "q": [
+        "How old was she? – Hány évesen lett nagymester?",
+        "Fifteen",
+        "Five",
+        "Fifty"
+      ],
+      "fact": "Alig volt idősebb nálatok, amikor nagymester lett."
+    },
+    {
+      "name": "László Bíró",
+      "hu": "Bíró László József",
+      "icon": "🖊️",
+      "field": "The pen · A toll",
+      "rows": [
+        [
+          "He was a Hungarian inventor.",
+          "Magyar feltaláló volt.",
+          "hí voz ö hangériön inventö."
+        ],
+        [
+          "He invented a modern ballpoint pen.",
+          "Feltalált egy modern golyóstollat.",
+          "hí inventid ö modön bólpojnt pen."
+        ],
+        [
+          "We use pens every day.",
+          "Mindennap használunk tollakat.",
+          "ví júz penz evri déj."
+        ]
+      ],
+      "q": [
+        "What did he invent? – Mit talált fel?",
+        "A ballpoint pen",
+        "A cube",
+        "A football"
+      ],
+      "fact": "A brit angolban a biro szó golyóstollat is jelent."
+    },
+    {
+      "name": "Katalin Karikó",
+      "hu": "Karikó Katalin",
+      "icon": "🧬",
+      "field": "Science · Tudomány",
+      "rows": [
+        [
+          "She is a Hungarian scientist.",
+          "Magyar tudós.",
+          "sí iz ö hangériön szájöntiszt."
+        ],
+        [
+          "Her work helped develop new vaccines.",
+          "Munkája segített új vakcinák kifejlesztésében.",
+          "hö vörk helpt divelöp njú vekszínz."
+        ],
+        [
+          "She won a Nobel Prize in 2023.",
+          "2023-ban Nobel-díjat nyert.",
+          "sí van ö nóubel prájz in tventi tventi thrí."
+        ]
+      ],
+      "q": [
+        "What did she win? – Mit nyert?",
+        "A Nobel Prize",
+        "A football match",
+        "A chess game"
+      ],
+      "fact": "Drew Weissmannal közösen kapta meg a díjat."
+    },
+    {
+      "name": "Albert Szent-Györgyi",
+      "hu": "Szent-Györgyi Albert",
+      "icon": "🫑",
+      "field": "Vitamin C · C-vitamin",
+      "rows": [
+        [
+          "He was a Hungarian scientist.",
+          "Magyar tudós volt.",
+          "hí voz ö hangériön szájöntiszt."
+        ],
+        [
+          "He studied vitamin C.",
+          "A C-vitamint kutatta.",
+          "hí sztadid vitömin szí."
+        ],
+        [
+          "He won a Nobel Prize in 1937.",
+          "1937-ben Nobel-díjat nyert.",
+          "hí van ö nóubel prájz in nájntín thörti szevön."
+        ]
+      ],
+      "q": [
+        "What did he study? – Mit kutatott?",
+        "Vitamin C",
+        "Football",
+        "Chess"
+      ],
+      "fact": "A szegedi paprika fontos szerepet játszott C-vitamin-kutatásában."
+    }
+  ],
+  "reading": [
+    [
+      "He is a Hungarian inventor.",
+      "Magyar feltaláló.",
+      "hí iz ö hangériön inventö."
+    ],
+    [
+      "He invented the Rubik's Cube in 1974.",
+      "1974-ben feltalálta a Rubik-kockát.",
+      "hí inventid dö Rubiksz kjúb in nájntín szevönti fór."
+    ],
+    [
+      "The cube has six faces.",
+      "A kockának hat oldala (lapja) van.",
+      "dö kjúb hez sziksz féjsziz."
+    ],
+    [
+      "He was a famous footballer.",
+      "Híres labdarúgó volt.",
+      "hí voz ö féjmösz futbólö."
+    ],
+    [
+      "He played for Hungary.",
+      "Magyarország válogatottjában játszott.",
+      "hí pléjd fö Hangöri."
+    ],
+    [
+      "He won an Olympic gold medal in 1952.",
+      "1952-ben olimpiai aranyérmet nyert.",
+      "hí van ön olimpik góuld medöl in nájntín fifti tú."
+    ],
+    [
+      "She is a Hungarian chess player.",
+      "Magyar sakkozó.",
+      "sí iz ö hangériön csesz pléjö."
+    ],
+    [
+      "She became a grandmaster at fifteen.",
+      "Tizenöt évesen nagymester lett.",
+      "sí bikéjm ö grendmásztö et fiftín."
+    ],
+    [
+      "She played against the best chess players.",
+      "A legjobb sakkozók ellen játszott.",
+      "sí pléjd ögenszt dö beszt csesz pléjöz."
+    ],
+    [
+      "He was a Hungarian inventor.",
+      "Magyar feltaláló volt.",
+      "hí voz ö hangériön inventö."
+    ],
+    [
+      "He invented a modern ballpoint pen.",
+      "Feltalált egy modern golyóstollat.",
+      "hí inventid ö modön bólpojnt pen."
+    ],
+    [
+      "We use pens every day.",
+      "Mindennap használunk tollakat.",
+      "ví júz penz evri déj."
+    ],
+    [
+      "She is a Hungarian scientist.",
+      "Magyar tudós.",
+      "sí iz ö hangériön szájöntiszt."
+    ],
+    [
+      "Her work helped develop new vaccines.",
+      "Munkája segített új vakcinák kifejlesztésében.",
+      "hö vörk helpt divelöp njú vekszínz."
+    ],
+    [
+      "She won a Nobel Prize in 2023.",
+      "2023-ban Nobel-díjat nyert.",
+      "sí van ö nóubel prájz in tventi tventi thrí."
+    ],
+    [
+      "He was a Hungarian scientist.",
+      "Magyar tudós volt.",
+      "hí voz ö hangériön szájöntiszt."
+    ],
+    [
+      "He studied vitamin C.",
+      "A C-vitamint kutatta.",
+      "hí sztadid vitömin szí."
+    ],
+    [
+      "He won a Nobel Prize in 1937.",
+      "1937-ben Nobel-díjat nyert.",
+      "hí van ö nóubel prájz in nájntín thörti szevön."
+    ]
+  ],
+  "short": [
+    [
+      "He invented the Rubik's Cube in 1974.",
+      "1974-ben feltalálta a Rubik-kockát.",
+      "hí inventid dö Rubiksz kjúb in nájntín szevönti fór."
+    ],
+    [
+      "He played for Hungary.",
+      "Magyarország válogatottjában játszott.",
+      "hí pléjd fö Hangöri."
+    ],
+    [
+      "She became a grandmaster at fifteen.",
+      "Tizenöt évesen nagymester lett.",
+      "sí bikéjm ö grendmásztö et fiftín."
+    ],
+    [
+      "He invented a modern ballpoint pen.",
+      "Feltalált egy modern golyóstollat.",
+      "hí inventid ö modön bólpojnt pen."
+    ],
+    [
+      "Her work helped develop new vaccines.",
+      "Munkája segített új vakcinák kifejlesztésében.",
+      "hö vörk helpt divelöp njú vekszínz."
+    ],
+    [
+      "He studied vitamin C.",
+      "A C-vitamint kutatta.",
+      "hí sztadid vitömin szí."
+    ]
+  ],
+  "vocab": [
+    [
+      "Hungarian",
+      "magyar",
+      "hangériön"
+    ],
+    [
+      "famous",
+      "híres",
+      "féjmösz"
+    ],
+    [
+      "inventor",
+      "feltaláló",
+      "inventö"
+    ],
+    [
+      "invented",
+      "feltalálta",
+      "inventid"
+    ],
+    [
+      "cube",
+      "kocka",
+      "kjúb"
+    ],
+    [
+      "footballer",
+      "labdarúgó",
+      "futbólö"
+    ],
+    [
+      "played",
+      "játszott",
+      "pléjd"
+    ],
+    [
+      "won",
+      "nyert",
+      "van"
+    ],
+    [
+      "gold medal",
+      "aranyérem",
+      "góuld medöl"
+    ],
+    [
+      "chess",
+      "sakk",
+      "csesz"
+    ],
+    [
+      "grandmaster",
+      "nagymester",
+      "grendmásztö"
+    ],
+    [
+      "fifteen",
+      "tizenöt",
+      "fiftín"
+    ],
+    [
+      "ballpoint pen",
+      "golyóstoll",
+      "bólpojnt pen"
+    ],
+    [
+      "scientist",
+      "tudós",
+      "szájöntiszt"
+    ],
+    [
+      "work",
+      "munka",
+      "vörk"
+    ],
+    [
+      "vaccine",
+      "vakcina, oltóanyag",
+      "vekszín"
+    ],
+    [
+      "Nobel Prize",
+      "Nobel-díj",
+      "nóubel prájz"
+    ],
+    [
+      "studied",
+      "kutatta, tanulmányozta",
+      "sztadid"
+    ],
+    [
+      "vitamin C",
+      "C-vitamin",
+      "vitömin szí"
+    ],
+    [
+      "every day",
+      "mindennap",
+      "evri déj"
+    ]
+  ],
+  "grammar": [
+    [
+      "He / She",
+      "He was a footballer. She is a scientist.",
+      "Labdarúgó volt. (férfi) Tudós. (nő)",
+      "He = ő (férfi), she = ő (nő). Is = van, was = volt. Magyarul jelen időben a van gyakran elmarad."
+    ],
+    [
+      "Past Simple",
+      "He invented a pen. She won a prize.",
+      "Feltalált egy tollat. Díjat nyert.",
+      "invent → invented; win → won; play → played; study → studied. A múlt idejű alak he és she után is ugyanaz."
+    ]
+  ],
+  "q": [
+    [
+      "He ___ a famous footballer.",
+      "was",
+      "were",
+      "are"
+    ],
+    [
+      "She ___ a Hungarian scientist.",
+      "is",
+      "am",
+      "are"
+    ],
+    [
+      "He ___ a pen.",
+      "invented",
+      "invent",
+      "inventing"
+    ],
+    [
+      "She ___ a Nobel Prize.",
+      "won",
+      "win",
+      "wins"
+    ],
+    [
+      "He ___ football.",
+      "played",
+      "play",
+      "playing"
+    ],
+    [
+      "She ___ chess.",
+      "played",
+      "play",
+      "playing"
+    ],
+    [
+      "He ___ vitamin C.",
+      "studied",
+      "study",
+      "studying"
+    ],
+    [
+      "He =",
+      "ő (férfi)",
+      "ő (nő)",
+      "mi"
+    ],
+    [
+      "She =",
+      "ő (nő)",
+      "ő (férfi)",
+      "ők"
+    ]
+  ],
+  "readQs": [
+    [
+      "What did he invent? – Mit talált fel?",
+      "The Rubik's Cube",
+      "A football",
+      "A pen"
+    ],
+    [
+      "What sport did he play? – Milyen sportot űzött?",
+      "Football",
+      "Chess",
+      "Tennis"
+    ],
+    [
+      "How old was she? – Hány évesen lett nagymester?",
+      "Fifteen",
+      "Five",
+      "Fifty"
+    ],
+    [
+      "What did he invent? – Mit talált fel?",
+      "A ballpoint pen",
+      "A cube",
+      "A football"
+    ],
+    [
+      "What did she win? – Mit nyert?",
+      "A Nobel Prize",
+      "A football match",
+      "A chess game"
+    ],
+    [
+      "What did he study? – Mit kutatott?",
+      "Vitamin C",
+      "Football",
+      "Chess"
+    ]
+  ],
+  "listen": [
+    [
+      "He invented the Rubik's Cube in 1974.",
+      "Mit talált fel?",
+      "A Rubik-kockát.",
+      "Egy tollat.",
+      "Egy telefont."
+    ],
+    [
+      "He played for Hungary.",
+      "Milyen csapatban játszott?",
+      "A magyar válogatottban.",
+      "A francia válogatottban.",
+      "Egy teniszcsapatban."
+    ],
+    [
+      "She became a grandmaster at fifteen.",
+      "Hány évesen lett nagymester?",
+      "15 évesen.",
+      "5 évesen.",
+      "50 évesen."
+    ],
+    [
+      "He invented a modern ballpoint pen.",
+      "Mit talált fel?",
+      "Egy golyóstollat.",
+      "Egy kockát.",
+      "Egy cipőt."
+    ],
+    [
+      "Her work helped develop new vaccines.",
+      "Miben segített a munkája?",
+      "Új vakcinák fejlesztésében.",
+      "Egy új labda gyártásában.",
+      "Egy új játék készítésében."
+    ],
+    [
+      "He studied vitamin C.",
+      "Mit kutatott?",
+      "A C-vitamint.",
+      "A sakkot.",
+      "A futballt."
+    ]
+  ],
+  "writing": [
+    [
+      "Híres labdarúgó volt. (férfi)",
+      "He was a famous footballer."
+    ],
+    [
+      "Magyar tudós. (nő)",
+      "She is a Hungarian scientist."
+    ],
+    [
+      "Díjat nyert. (nő)",
+      "She won a prize."
+    ],
+    [
+      "Feltalált egy tollat. (férfi)",
+      "He invented a pen."
+    ]
+  ],
+  "talk": [
+    "My famous Hungarian",
+    "Válassz egy híres magyart és mutasd be két mondatban!",
+    "He / She is / was …"
+  ],
+  "sources": [
+    [
+      "Rubik-kocka – Iparművészeti Múzeum",
+      "https://collections.imm.hu/gyujtemeny/jatek-buvos-kocka/2382"
+    ],
+    [
+      "Puskás – UEFA",
+      "https://www.uefa.com/news-media/news/01bb-0f848ed1852b-8875b56d1c80-1000--puskas-hungary-s-greatest/"
+    ],
+    [
+      "Polgár Judit – FIDE",
+      "https://wom.fide.com/judit-polgar/"
+    ],
+    [
+      "Bíró – Science Museum",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co8057178/biro-ballpoint-pen-ballpoint-pen"
+    ],
+    [
+      "Karikó Katalin – Nobel-díj",
+      "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
+    ],
+    [
+      "Szent-Györgyi – Nobel-díj",
+      "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/all/"
+    ]
+  ]
+}
 ];
