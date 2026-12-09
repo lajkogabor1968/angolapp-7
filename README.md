@@ -6,7 +6,7 @@
 - A lessons.js végéhez új leckeobjektum adható egyedi, állandó azonosítóval. A lecke adatmezői: id, title, theme, reading, short, vocab, grammar, q, readQs, listen, writing, talk. Az egyes sorok szerkezete a meglévő leckékben látható. Az első két olvasásértési kérdésre a rövidített szövegnek is választ kell adnia.
 - Új vagy módosított hangok: futtasd a `python generate-audio.py` parancsot (Node.js, eSpeak, FFmpeg szükséges). A szkript csak új vagy módosított szövegeket generál. A hangfájlokkal együtt kell közzétenni.
 - A felület a leckéket automatikusan kilistázza; az új leckék megjelennek a Saját tesztben. A meglévő azonosítók megőrzése szükséges a helyi eredmények megtartásához.
-- A tanári dolgozat külön hetedikes Apps Script kapcsolata a teacher-test/config.js fájlba kerül. Az üres konfiguráció mellett a gomb letiltott; nincs tényleges Google-táblázatos beküldés.
+- A tanári témazáró a Digitális Tanulóműhely központi dolgozatkezelőjében nyílik meg. A tanulói és a tanári útvonal a teacher-test/config.js fájlban szerepel. A feladatsort a tanár a központban ellenőrzi és hagyja jóvá.
 
 ## Közzététel a Digitális Tanulóműhelyben
 1. Hozz létre `lajkogabor1968/angolapp-7` nevű önálló GitHub-repozitóriumot; töltsd fel e csomag tartalmát a főág gyökerébe (ne egy másik alkalmazás almappájába).
