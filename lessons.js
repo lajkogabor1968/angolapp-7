@@ -2916,4 +2916,703 @@ writing:[['Cousteau francia felfedező volt.','Cousteau was a French explorer.']
     ]
   ]
 }
+,
+{
+  "id": "4a",
+  "title": "4a · I've got an app for that",
+  "theme": "Digitális eszközök · túrázás · used to · régi szokások",
+  "reading": [
+    [
+      "What have you got in your backpack, Granny?",
+      "Mi van a hátizsákodban, nagyi?",
+      "Vot hev jú got in jó bekpek, greni?"
+    ],
+    [
+      "It looks really heavy!",
+      "Nagyon nehéznek látszik!",
+      "It luksz ríöli hevi!"
+    ],
+    [
+      "I used to go hiking with my father when I was a girl.",
+      "Régen az apukámmal jártam túrázni, amikor kislány voltam.",
+      "Áj júszt tö góu hájking vid máj fádhö ven áj voz ö görl."
+    ],
+    [
+      "We need lots of things, dear.",
+      "Sok mindenre szükségünk van, kedvesem.",
+      "Ví níd lotsz öv thingz, díö."
+    ],
+    [
+      "We need a map, a compass...",
+      "Kell egy térkép, egy iránytű…",
+      "Ví níd ö mep, ö kampösz."
+    ],
+    [
+      "No, we don't!",
+      "Dehogy kell!",
+      "Nóu, ví dóunt!"
+    ],
+    [
+      "I've only got my phone.",
+      "Nálam csak a telefonom van.",
+      "Ájv óunli got máj fóun."
+    ],
+    [
+      "It's got an app for everything!",
+      "Mindenre van rajta egy alkalmazás!",
+      "Itsz got ön ep för evrithing!"
+    ],
+    [
+      "Well, we didn't use to have mobile phones in the past...",
+      "Nos, régen nem volt mobiltelefonunk…",
+      "Vel, ví didnt júsz tö hev móubájl fóunz in dö pászt."
+    ],
+    [
+      "Let's check the map.",
+      "Nézzük meg a térképet!",
+      "Letsz csek dö mep."
+    ],
+    [
+      "This trail goes north, I think.",
+      "Azt hiszem, ez az ösvény észak felé vezet.",
+      "Disz tréjl góuz north, áj think."
+    ],
+    [
+      "Here, take the compass...",
+      "Tessék, fogd az iránytűt…",
+      "Hiö, téjk dö kampösz."
+    ],
+    [
+      "Um... I don't even know how to use this!",
+      "Öö… még azt sem tudom, hogyan kell ezt használni!",
+      "Öm, áj dóunt ívön nóu háu tö júz disz!"
+    ],
+    [
+      "Forget it!",
+      "Hagyjuk!",
+      "Föget it!"
+    ],
+    [
+      "I can check the GPS on my phone, Granny.",
+      "Megnézhetem a GPS-t a telefonomon, nagyi.",
+      "Áj ken csek dö dzsí pí esz on máj fóun, greni."
+    ],
+    [
+      "I used to know a lot about flowers.",
+      "Régen sokat tudtam a virágokról.",
+      "Áj júszt tö nóu ö lot öbáut fláuöz."
+    ],
+    [
+      "I wonder what kind of flower this is.",
+      "Vajon milyen virág ez?",
+      "Áj vandö vot kájnd öv fláuö disz iz."
+    ],
+    [
+      "Let's check my book.",
+      "Nézzük meg a könyvemet!",
+      "Letsz csek máj buk."
+    ],
+    [
+      "It's OK, I can check it...",
+      "Semmi gond, megnézhetem…",
+      "Itsz óukéj, áj ken csek it."
+    ],
+    [
+      "It's a chicory flower.",
+      "Ez egy katángvirág.",
+      "Itsz ö csiköri fláuö."
+    ],
+    [
+      "Is that information in your phone?",
+      "Ez az információ benne van a telefonodban?",
+      "Iz det informéjsön in jó fóun?"
+    ],
+    [
+      "No, but I've got Internet.",
+      "Nem, de van internetem.",
+      "Nóu, bát ájv got intönet."
+    ],
+    [
+      "Our car is near.",
+      "Közel van az autónk.",
+      "Áuö ká iz niö."
+    ],
+    [
+      "Good, because it's getting dark.",
+      "Jó, mert kezd sötétedni.",
+      "Gud, bikoz itsz geting dák."
+    ],
+    [
+      "I can turn on the torch on my phone.",
+      "Bekapcsolhatom a zseblámpát a telefonomon.",
+      "Áj ken törn on dö tócs on máj fóun."
+    ],
+    [
+      "Uh-oh! The battery's dead.",
+      "Hoppá! Lemerült az akkumulátor.",
+      "Á-óu! Dö betöriz ded."
+    ],
+    [
+      "Don't worry.",
+      "Ne aggódj!",
+      "Dóunt vari."
+    ],
+    [
+      "It's a good thing I have a torch with me.",
+      "Még jó, hogy van nálam zseblámpa.",
+      "Itsz ö gud thing áj hev ö tócs vid mí."
+    ]
+  ],
+  "short": [
+    [
+      "What have you got in your backpack, Granny?",
+      "Mi van a hátizsákodban, nagyi?",
+      "Vot hev jú got in jó bekpek, greni?"
+    ],
+    [
+      "It looks really heavy!",
+      "Nagyon nehéznek látszik!",
+      "It luksz ríöli hevi!"
+    ],
+    [
+      "I used to go hiking with my father when I was a girl.",
+      "Régen az apukámmal jártam túrázni, amikor kislány voltam.",
+      "Áj júszt tö góu hájking vid máj fádhö ven áj voz ö görl."
+    ],
+    [
+      "We need lots of things, dear.",
+      "Sok mindenre szükségünk van, kedvesem.",
+      "Ví níd lotsz öv thingz, díö."
+    ],
+    [
+      "We need a map, a compass...",
+      "Kell egy térkép, egy iránytű…",
+      "Ví níd ö mep, ö kampösz."
+    ],
+    [
+      "No, we don't!",
+      "Dehogy kell!",
+      "Nóu, ví dóunt!"
+    ],
+    [
+      "I've only got my phone.",
+      "Nálam csak a telefonom van.",
+      "Ájv óunli got máj fóun."
+    ],
+    [
+      "It's got an app for everything!",
+      "Mindenre van rajta egy alkalmazás!",
+      "Itsz got ön ep för evrithing!"
+    ],
+    [
+      "Well, we didn't use to have mobile phones in the past...",
+      "Nos, régen nem volt mobiltelefonunk…",
+      "Vel, ví didnt júsz tö hev móubájl fóunz in dö pászt."
+    ],
+    [
+      "Let's check the map.",
+      "Nézzük meg a térképet!",
+      "Letsz csek dö mep."
+    ],
+    [
+      "This trail goes north, I think.",
+      "Azt hiszem, ez az ösvény észak felé vezet.",
+      "Disz tréjl góuz north, áj think."
+    ],
+    [
+      "Here, take the compass...",
+      "Tessék, fogd az iránytűt…",
+      "Hiö, téjk dö kampösz."
+    ],
+    [
+      "Um... I don't even know how to use this!",
+      "Öö… még azt sem tudom, hogyan kell ezt használni!",
+      "Öm, áj dóunt ívön nóu háu tö júz disz!"
+    ],
+    [
+      "Forget it!",
+      "Hagyjuk!",
+      "Föget it!"
+    ],
+    [
+      "I can check the GPS on my phone, Granny.",
+      "Megnézhetem a GPS-t a telefonomon, nagyi.",
+      "Áj ken csek dö dzsí pí esz on máj fóun, greni."
+    ],
+    [
+      "I used to know a lot about flowers.",
+      "Régen sokat tudtam a virágokról.",
+      "Áj júszt tö nóu ö lot öbáut fláuöz."
+    ],
+    [
+      "I wonder what kind of flower this is.",
+      "Vajon milyen virág ez?",
+      "Áj vandö vot kájnd öv fláuö disz iz."
+    ],
+    [
+      "Let's check my book.",
+      "Nézzük meg a könyvemet!",
+      "Letsz csek máj buk."
+    ],
+    [
+      "It's OK, I can check it...",
+      "Semmi gond, megnézhetem…",
+      "Itsz óukéj, áj ken csek it."
+    ],
+    [
+      "It's a chicory flower.",
+      "Ez egy katángvirág.",
+      "Itsz ö csiköri fláuö."
+    ],
+    [
+      "Is that information in your phone?",
+      "Ez az információ benne van a telefonodban?",
+      "Iz det informéjsön in jó fóun?"
+    ],
+    [
+      "No, but I've got Internet.",
+      "Nem, de van internetem.",
+      "Nóu, bát ájv got intönet."
+    ],
+    [
+      "Our car is near.",
+      "Közel van az autónk.",
+      "Áuö ká iz niö."
+    ],
+    [
+      "Good, because it's getting dark.",
+      "Jó, mert kezd sötétedni.",
+      "Gud, bikoz itsz geting dák."
+    ],
+    [
+      "I can turn on the torch on my phone.",
+      "Bekapcsolhatom a zseblámpát a telefonomon.",
+      "Áj ken törn on dö tócs on máj fóun."
+    ],
+    [
+      "Uh-oh! The battery's dead.",
+      "Hoppá! Lemerült az akkumulátor.",
+      "Á-óu! Dö betöriz ded."
+    ],
+    [
+      "Don't worry.",
+      "Ne aggódj!",
+      "Dóunt vari."
+    ],
+    [
+      "It's a good thing I have a torch with me.",
+      "Még jó, hogy van nálam zseblámpa.",
+      "Itsz ö gud thing áj hev ö tócs vid mí."
+    ]
+  ],
+  "vocab": [
+    [
+      "turn on",
+      "bekapcsol",
+      "törn on"
+    ],
+    [
+      "turn off",
+      "kikapcsol",
+      "törn of"
+    ],
+    [
+      "chat online",
+      "online cseveg",
+      "cset onlájn"
+    ],
+    [
+      "send emails",
+      "e-maileket küld",
+      "szend ímélz"
+    ],
+    [
+      "receive text messages",
+      "szöveges üzeneteket kap",
+      "riszív tekszt meszidzsiz"
+    ],
+    [
+      "download apps",
+      "alkalmazásokat tölt le",
+      "dáunlóud epsz"
+    ],
+    [
+      "make a video call",
+      "videóhívást indít",
+      "méjk ö vidióu kól"
+    ],
+    [
+      "post something on a website",
+      "közzétesz valamit egy weboldalon",
+      "póuszt szamthing on ö webszájt"
+    ],
+    [
+      "use the Internet",
+      "használja az internetet",
+      "júz di intönet"
+    ],
+    [
+      "save a document",
+      "elment egy dokumentumot",
+      "széjv ö dokjument"
+    ],
+    [
+      "delete a picture",
+      "töröl egy képet",
+      "dilít ö pikcsö"
+    ],
+    [
+      "print a picture",
+      "kinyomtat egy képet",
+      "print ö pikcsö"
+    ],
+    [
+      "app",
+      "alkalmazás",
+      "ep"
+    ],
+    [
+      "laptop",
+      "hordozható számítógép",
+      "leptop"
+    ],
+    [
+      "mobile phone",
+      "mobiltelefon",
+      "móubájl fóun"
+    ],
+    [
+      "tablet",
+      "táblagép",
+      "teblöt"
+    ],
+    [
+      "website",
+      "weboldal",
+      "webszájt"
+    ],
+    [
+      "gadget",
+      "kütyü, eszköz",
+      "gedzsit"
+    ],
+    [
+      "backpack",
+      "hátizsák",
+      "bekpek"
+    ],
+    [
+      "heavy",
+      "nehéz",
+      "hevi"
+    ],
+    [
+      "hiking",
+      "túrázás",
+      "hájking"
+    ],
+    [
+      "map",
+      "térkép",
+      "mep"
+    ],
+    [
+      "compass",
+      "iránytű",
+      "kampösz"
+    ],
+    [
+      "trail",
+      "ösvény",
+      "tréjl"
+    ],
+    [
+      "north",
+      "észak",
+      "north"
+    ],
+    [
+      "GPS",
+      "GPS, helymeghatározó rendszer",
+      "dzsí pí esz"
+    ],
+    [
+      "flower",
+      "virág",
+      "fláuö"
+    ],
+    [
+      "chicory",
+      "katáng",
+      "csiköri"
+    ],
+    [
+      "information",
+      "információ",
+      "informéjsön"
+    ],
+    [
+      "torch",
+      "zseblámpa",
+      "tócs"
+    ],
+    [
+      "battery",
+      "akkumulátor, elem",
+      "betöri"
+    ],
+    [
+      "dark",
+      "sötét",
+      "dák"
+    ],
+    [
+      "forget it",
+      "hagyd, felejtsd el",
+      "föget it"
+    ],
+    [
+      "don't worry",
+      "ne aggódj",
+      "dóunt vari"
+    ],
+    [
+      "the battery is dead",
+      "lemerült az akkumulátor",
+      "dö betöri iz ded"
+    ]
+  ],
+  "grammar": [
+    [
+      "1. Mikor használjuk? · RÉGEN – MOST",
+      "I used to like strawberry ice cream when I was a child.",
+      "Gyerekkoromban szerettem az eperfagylaltot.",
+      "A used to olyan múltbeli szokást vagy állapotot jelöl, amely régen jellemző volt, de ma már nem (vagy megváltozott). Magyarul: régen, hajdan, valaha, szoktam. Nem egyszeri eseményre való. Állítás: alany + used to + ige alapalakja. Minden személyben used to."
+    ],
+    [
+      "2. Tagadás · didn't use to",
+      "Kelly didn't use to have long hair.",
+      "Kellynek régen nem volt hosszú haja.",
+      "Alany + didn't use to + alapige. A did már jelzi a múltat, ezért a use végén NINCS d! Teljes alak: did not use to. Régen nem volt hosszú haja, most viszont van."
+    ],
+    [
+      "3. Kérdés · Did ... use to?",
+      "Did your dad use to go hiking?",
+      "Apukád régen járt túrázni?",
+      "Did + alany + use to + alapige? A did kerül előre, a use végéről eltűnik a d. Kérdőszóval: Where did you use to live? (Hol laktál régen?)"
+    ],
+    [
+      "4. Rövid válasz",
+      "Yes, he did. No, he didn't.",
+      "Igen. Nem.",
+      "Yes, I/you/he/she/we/they did. No, I/you/he/she/we/they didn't. A rövid válaszban nem ismételjük meg a use to szerkezetet."
+    ],
+    [
+      "5. Különbség: régen és most",
+      "I used to walk to school, but now I ride my bike.",
+      "Régen gyalog jártam iskolába, de most biciklivel járok.",
+      "A but now (de most) világosan megmutatja a változást. A used to után mindig alapige következik: walk, ride, have, be. Nem walked, walking vagy had."
+    ],
+    [
+      "6. Past Simple vagy used to?",
+      "I used my phone yesterday.",
+      "Tegnap használtam a telefonomat.",
+      "A Past Simple egyszeri vagy ismétlődő múltbeli eseményt is jelölhet; a used to kifejezetten egy régi szokást vagy állapotot hangsúlyozza. Yesterday I used my phone = tegnap használtam a telefonomat; I used to use a phone = régen szoktam telefont használni."
+    ],
+    [
+      "7. Ráadás: ne keverd össze!",
+      "I am used to getting up early.",
+      "Hozzá vagyok szokva a korai keléshez.",
+      "Be used to + főnév vagy -ing = hozzá van szokva valamihez. Ez nem ugyanaz a szerkezet! A leckében a used to + alapige a cél. A magyar betűs kiejtés csak közelítés; a th/dh hangokat az angol hangmintáról tanuld."
+    ]
+  ],
+  "q": [
+    [
+      "Tim ___ (walk) to school, but now he rides his bike.",
+      "used to walk",
+      "use to walk",
+      "used to walked"
+    ],
+    [
+      "Sally ___ (not play) tennis, but now she plays every weekend.",
+      "didn't use to play",
+      "didn't used to play",
+      "not used to play"
+    ],
+    [
+      "We ___ (go) to the youth club after school, but now we only go at the weekend.",
+      "used to go",
+      "used to went",
+      "use to go"
+    ],
+    [
+      "___ Peter ___ (live) in London when he was young?",
+      "Did / use to live",
+      "Did / used to live",
+      "Does / used to live"
+    ],
+    [
+      "___ you ___ (have) a pet cat?",
+      "Did / use to have",
+      "Did / used to have",
+      "Do / used to have"
+    ],
+    [
+      "No, I ___ (have) a parrot.",
+      "used to have",
+      "used to had",
+      "use to have"
+    ],
+    [
+      "I used to ___ shy.",
+      "be",
+      "was",
+      "been"
+    ],
+    [
+      "Did you use to play football? Yes, I ___.",
+      "did",
+      "used",
+      "do"
+    ],
+    [
+      "She didn't ___ to like maths.",
+      "use",
+      "used",
+      "uses"
+    ],
+    [
+      "Melyik mondat beszél megváltozott régi szokásról?",
+      "I used to play outside.",
+      "I played outside yesterday.",
+      "I am playing outside now."
+    ]
+  ],
+  "readQs": [
+    [
+      "Why is Granny's backpack heavy?",
+      "She has lots of things in it.",
+      "She has only a phone.",
+      "It is empty."
+    ],
+    [
+      "What did Jenny take with her?",
+      "Her mobile phone.",
+      "A map and compass.",
+      "A flower book."
+    ],
+    [
+      "Does Jenny know how to use a compass?",
+      "No, she doesn't.",
+      "Yes, she does.",
+      "Granny doesn't know."
+    ],
+    [
+      "What kind of book has Granny got?",
+      "A book about flowers.",
+      "A book about computers.",
+      "A book about cars."
+    ],
+    [
+      "How do they find the name of the flower?",
+      "Jenny checks the Internet.",
+      "They ask a stranger.",
+      "They use the compass."
+    ],
+    [
+      "Why can't Jenny turn on the torch on her phone?",
+      "The battery is dead.",
+      "It is too bright.",
+      "She has lost her phone."
+    ]
+  ],
+  "listen": [
+    [
+      "I used to have a laptop, but now I have a laptop and a tablet.",
+      "Mije volt régen a fiúnak?",
+      "Laptopja.",
+      "Laptopja és tabletje.",
+      "Csak tabletje."
+    ],
+    [
+      "Can you help me? I want to print this picture. Of course. Turn on the printer first.",
+      "Miben segít a lány?",
+      "Kép nyomtatásában.",
+      "Videóhívásban.",
+      "Kép törlésében."
+    ],
+    [
+      "The battery is dead. Take the torch from my backpack and follow the path to the north.",
+      "Mit kell tenned?",
+      "Vedd elő a zseblámpát és menj észak felé.",
+      "Kapcsold be a telefont.",
+      "Menj dél felé."
+    ]
+  ],
+  "writing": [
+    [
+      "Régen gyalog jártam iskolába.",
+      "I used to walk to school."
+    ],
+    [
+      "Régen nem volt mobiltelefonom.",
+      "I didn't use to have a mobile phone.",
+      "I did not use to have a mobile phone."
+    ],
+    [
+      "Régen jártál túrázni?",
+      "Did you use to go hiking?"
+    ],
+    [
+      "Régen félénk voltam.",
+      "I used to be shy."
+    ],
+    [
+      "Régen könyveket olvastam, de most videókat nézek.",
+      "I used to read books, but now I watch videos."
+    ]
+  ],
+  "talk": [
+    "Then and now · Régen és most",
+    "Párban beszéljetek arról, mit csináltatok 2–5 éve, és mit csináltok most. Tegyetek fel legalább egy kérdést.",
+    "I used to … / I didn't use to … / Did you use to …? / Yes, I did. / No, I didn't."
+  ],
+  "models": [
+    [
+      "I used to like strawberry ice cream when I was a child.",
+      "Gyerekkoromban szerettem az eperfagylaltot.",
+      "Áj júszt tö lájk sztróböri ájsz krím ven áj voz ö csájld."
+    ],
+    [
+      "Kelly didn't use to have long hair.",
+      "Kellynek régen nem volt hosszú haja.",
+      "Keli didnt júsz tö hev long heö."
+    ],
+    [
+      "Did your dad use to go hiking?",
+      "Apukád régen járt túrázni?",
+      "Did jó ded júsz tö góu hájking?"
+    ],
+    [
+      "Yes, he did. No, he didn't.",
+      "Igen. Nem.",
+      "Jesz, hí did. Nóu, hí didnt."
+    ],
+    [
+      "I used to walk to school, but now I ride my bike.",
+      "Régen gyalog jártam iskolába, de most biciklivel járok.",
+      "Áj júszt tö vók tö szkúl, bát náu áj rájd máj bájk."
+    ],
+    [
+      "I used my phone yesterday.",
+      "Tegnap használtam a telefonomat.",
+      "Áj júzd máj fóun jesztödéj."
+    ],
+    [
+      "I am used to getting up early.",
+      "Hozzá vagyok szokva a korai keléshez.",
+      "Áj em júszt tö geting áp örli."
+    ]
+  ]
+}
 ];
