@@ -1,15 +1,16 @@
 'use strict';
 let workbookGroup=null;
 function workbookItems(group){return (group.items||[]).map(i=>{
- const extra={alternatives:i.alternatives||[],hint:'Kezdőbetű: '+i.answer[0]+'.',workbookGroup:group.id};
+ const extra={alternatives:i.alternatives||[],hint:(i.hint||group.help||'')+' Kezdőbetű: '+i.answer[0]+'.',workbookGroup:group.id};
  // The normal level uses written answers for gaps and selection for long sentence tasks.
- if(level==='sni'||i.answer.split(' ').length>4)return choices([i.prompt,i.answer,...i.wrong],extra);
+ if(level==='sni'||(level==='btmn'&&current().id==='4a')||i.answer.split(' ').length>4)return choices([i.prompt,i.answer,...i.wrong],extra);
  return {prompt:i.prompt,answer:i.answer,...extra};
 });}
 function workbookPool(lesson){return (workbook[lesson.id]||[]).flatMap(g=>workbookItems(g));}
 function workbookHome(){
  const groups=workbook[current().id]||[];
  workbookGroup=null;
+ if(current().id==='4a'){const a=node('a','🎮 Offline Expedition – játékos gyakorlás');a.href='expedition-4a.html?mode='+encodeURIComponent(level);a.style.cssText='display:block;padding:12px;border:1px solid currentColor;border-radius:12px';content.append(a);}
  if(/^3[abcd]$/.test(current().id))content.append(button('🎮 Játékos feladatok – '+unit3InteractiveData[current().id].title,()=>{tab=12;activate()},'primary'));
  content.append(node('h3','Interaktív munkafüzet'),node('p','Válassz feladatcsoportot! A zárt feladatok azonnal javíthatók; az önálló írásokat a saját eszközöd tárolja.'));
  if(!groups.length){content.append(node('p','Ehhez a leckéhez még nem készült munkafüzet.','note'));return;}
